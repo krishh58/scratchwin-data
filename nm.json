@@ -1,9 +1,174 @@
 [
   {
+    "name": "Diamonds & Gold",
+    "price": 5.0,
+    "totalTickets": 532810,
+    "remainingTickets": 532788,
+    "gameNumber": "619",
+    "tiers": [
+      {
+        "prize": 25000,
+        "remaining": 3,
+        "total": 3
+      },
+      {
+        "prize": 1000,
+        "remaining": 11,
+        "total": 11
+      },
+      {
+        "prize": 500,
+        "remaining": 25,
+        "total": 25
+      },
+      {
+        "prize": 100,
+        "remaining": 1333,
+        "total": 1333
+      },
+      {
+        "prize": 50,
+        "remaining": 4439,
+        "total": 4439
+      },
+      {
+        "prize": 20,
+        "remaining": 17625,
+        "total": 17626
+      },
+      {
+        "prize": 10,
+        "remaining": 57272,
+        "total": 57273
+      },
+      {
+        "prize": 5,
+        "remaining": 70523,
+        "total": 70527
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/12/619.jpg"
+  },
+  {
+    "name": "Cosmic Crossword",
+    "price": 3.0,
+    "totalTickets": 1546388,
+    "remainingTickets": 1546376,
+    "gameNumber": "703",
+    "tiers": [
+      {
+        "prize": 10000,
+        "remaining": 3,
+        "total": 3
+      },
+      {
+        "prize": 5000,
+        "remaining": 8,
+        "total": 8
+      },
+      {
+        "prize": 100,
+        "remaining": 872,
+        "total": 872
+      },
+      {
+        "prize": 50,
+        "remaining": 3260,
+        "total": 3260
+      },
+      {
+        "prize": 30,
+        "remaining": 8614,
+        "total": 8614
+      },
+      {
+        "prize": 20,
+        "remaining": 16169,
+        "total": 16169
+      },
+      {
+        "prize": 15,
+        "remaining": 32245,
+        "total": 32245
+      },
+      {
+        "prize": 10,
+        "remaining": 48442,
+        "total": 48443
+      },
+      {
+        "prize": 5,
+        "remaining": 112935,
+        "total": 112937
+      },
+      {
+        "prize": 3,
+        "remaining": 193556,
+        "total": 193556
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/12/703.jpg"
+  },
+  {
+    "name": "Betty Boop\u2122",
+    "price": 2.0,
+    "totalTickets": 927261,
+    "remainingTickets": 412657,
+    "gameNumber": "670",
+    "tiers": [
+      {
+        "prize": 5000,
+        "remaining": 2,
+        "total": 4
+      },
+      {
+        "prize": 100,
+        "remaining": 202,
+        "total": 512
+      },
+      {
+        "prize": 40,
+        "remaining": 2629,
+        "total": 6672
+      },
+      {
+        "prize": 20,
+        "remaining": 2666,
+        "total": 6672
+      },
+      {
+        "prize": 10,
+        "remaining": 5493,
+        "total": 13344
+      },
+      {
+        "prize": 5,
+        "remaining": 11406,
+        "total": 26688
+      },
+      {
+        "prize": 3,
+        "remaining": 35795,
+        "total": 80064
+      },
+      {
+        "prize": 2,
+        "remaining": 24379,
+        "total": 53376
+      },
+      {
+        "prize": 2,
+        "remaining": 27519,
+        "total": 60048
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/11/670-4.jpg"
+  },
+  {
     "name": "Multiplier Crossword",
     "price": 5.0,
     "totalTickets": 572670,
-    "remainingTickets": 569427,
+    "remainingTickets": 567374,
     "gameNumber": "704",
     "tiers": [
       {
@@ -18,37 +183,37 @@
       },
       {
         "prize": 100,
-        "remaining": 709,
+        "remaining": 708,
         "total": 713
       },
       {
         "prize": 40,
-        "remaining": 8685,
+        "remaining": 8660,
         "total": 8743
       },
       {
         "prize": 20,
-        "remaining": 10151,
+        "remaining": 10110,
         "total": 10221
       },
       {
         "prize": 15,
-        "remaining": 20340,
+        "remaining": 20261,
         "total": 20475
       },
       {
         "prize": 10,
-        "remaining": 45796,
+        "remaining": 45641,
         "total": 46030
       },
       {
         "prize": 5,
-        "remaining": 40729,
+        "remaining": 40581,
         "total": 40952
       },
       {
         "prize": 5,
-        "remaining": 30543,
+        "remaining": 30426,
         "total": 30711
       }
     ],
@@ -58,7 +223,7 @@
     "name": "Godzilla",
     "price": 10.0,
     "totalTickets": 340500,
-    "remainingTickets": 307188,
+    "remainingTickets": 304508,
     "gameNumber": "697",
     "tiers": [
       {
@@ -73,32 +238,32 @@
       },
       {
         "prize": 500,
-        "remaining": 64,
+        "remaining": 63,
         "total": 72
       },
       {
         "prize": 100,
-        "remaining": 2156,
+        "remaining": 2143,
         "total": 2421
       },
       {
         "prize": 50,
-        "remaining": 10896,
+        "remaining": 10800,
         "total": 12201
       },
       {
         "prize": 20,
-        "remaining": 10939,
+        "remaining": 10832,
         "total": 12206
       },
       {
         "prize": 15,
-        "remaining": 33112,
+        "remaining": 32817,
         "total": 36604
       },
       {
         "prize": 10,
-        "remaining": 38640,
+        "remaining": 38316,
         "total": 42692
       }
     ],
@@ -108,7 +273,7 @@
     "name": "Pocket Change",
     "price": 1.0,
     "totalTickets": 540258,
-    "remainingTickets": 508113,
+    "remainingTickets": 505217,
     "gameNumber": "698",
     "tiers": [
       {
@@ -118,47 +283,47 @@
       },
       {
         "prize": 100,
-        "remaining": 76,
+        "remaining": 75,
         "total": 86
       },
       {
         "prize": 50,
-        "remaining": 391,
+        "remaining": 389,
         "total": 416
       },
       {
         "prize": 40,
-        "remaining": 578,
+        "remaining": 574,
         "total": 618
       },
       {
         "prize": 20,
-        "remaining": 1907,
+        "remaining": 1895,
         "total": 2042
       },
       {
         "prize": 10,
-        "remaining": 5742,
+        "remaining": 5708,
         "total": 6126
       },
       {
         "prize": 5,
-        "remaining": 9551,
+        "remaining": 9493,
         "total": 10202
       },
       {
         "prize": 2,
-        "remaining": 30689,
+        "remaining": 30522,
         "total": 32678
       },
       {
         "prize": 1,
-        "remaining": 36580,
+        "remaining": 36382,
         "total": 38828
       },
       {
         "prize": 1,
-        "remaining": 34635,
+        "remaining": 34426,
         "total": 36754
       }
     ],
@@ -168,7 +333,7 @@
     "name": "Snowman Cash",
     "price": 5.0,
     "totalTickets": 228446,
-    "remainingTickets": 162314,
+    "remainingTickets": 160037,
     "gameNumber": "696",
     "tiers": [
       {
@@ -188,27 +353,27 @@
       },
       {
         "prize": 100,
-        "remaining": 158,
+        "remaining": 154,
         "total": 217
       },
       {
         "prize": 50,
-        "remaining": 1438,
+        "remaining": 1403,
         "total": 2101
       },
       {
         "prize": 20,
-        "remaining": 5760,
+        "remaining": 5662,
         "total": 8310
       },
       {
         "prize": 10,
-        "remaining": 17522,
+        "remaining": 17280,
         "total": 24928
       },
       {
         "prize": 5,
-        "remaining": 24009,
+        "remaining": 23702,
         "total": 33244
       }
     ],
@@ -218,7 +383,7 @@
     "name": "Happy Pawlidays!",
     "price": 3.0,
     "totalTickets": 229366,
-    "remainingTickets": 176722,
+    "remainingTickets": 174432,
     "gameNumber": "695",
     "tiers": [
       {
@@ -233,37 +398,37 @@
       },
       {
         "prize": 100,
-        "remaining": 147,
+        "remaining": 143,
         "total": 204
       },
       {
         "prize": 50,
-        "remaining": 615,
+        "remaining": 607,
         "total": 839
       },
       {
         "prize": 20,
-        "remaining": 3739,
+        "remaining": 3683,
         "total": 4882
       },
       {
         "prize": 10,
-        "remaining": 5600,
+        "remaining": 5536,
         "total": 7323
       },
       {
         "prize": 6,
-        "remaining": 15185,
+        "remaining": 14993,
         "total": 19528
       },
       {
         "prize": 3,
-        "remaining": 11229,
+        "remaining": 11094,
         "total": 14672
       },
       {
         "prize": 3,
-        "remaining": 11305,
+        "remaining": 11144,
         "total": 14620
       }
     ],
@@ -273,57 +438,57 @@
     "name": "ELF",
     "price": 2.0,
     "totalTickets": 444867,
-    "remainingTickets": 381395,
+    "remainingTickets": 378885,
     "gameNumber": "694",
     "tiers": [
       {
         "prize": 500,
-        "remaining": 16,
+        "remaining": 14,
         "total": 20
       },
       {
         "prize": 100,
-        "remaining": 162,
+        "remaining": 159,
         "total": 190
       },
       {
         "prize": 50,
-        "remaining": 427,
+        "remaining": 422,
         "total": 506
       },
       {
         "prize": 40,
-        "remaining": 1229,
+        "remaining": 1220,
         "total": 1478
       },
       {
         "prize": 20,
-        "remaining": 2763,
+        "remaining": 2740,
         "total": 3274
       },
       {
         "prize": 10,
-        "remaining": 8299,
+        "remaining": 8232,
         "total": 9820
       },
       {
         "prize": 5,
-        "remaining": 16713,
+        "remaining": 16610,
         "total": 19644
       },
       {
         "prize": 3,
-        "remaining": 22566,
+        "remaining": 22430,
         "total": 26200
       },
       {
         "prize": 2,
-        "remaining": 19728,
+        "remaining": 19596,
         "total": 22912
       },
       {
         "prize": 2,
-        "remaining": 33836,
+        "remaining": 33620,
         "total": 39292
       }
     ],
@@ -333,32 +498,32 @@
     "name": "Winter Cash",
     "price": 1.0,
     "totalTickets": 584769,
-    "remainingTickets": 512297,
+    "remainingTickets": 509199,
     "gameNumber": "693",
     "tiers": [
       {
         "prize": 25,
-        "remaining": 3583,
+        "remaining": 3560,
         "total": 4213
       },
       {
         "prize": 10,
-        "remaining": 5431,
+        "remaining": 5403,
         "total": 6287
       },
       {
         "prize": 5,
-        "remaining": 12749,
+        "remaining": 12676,
         "total": 14661
       },
       {
         "prize": 2,
-        "remaining": 27582,
+        "remaining": 27408,
         "total": 31470
       },
       {
         "prize": 1,
-        "remaining": 66551,
+        "remaining": 66148,
         "total": 75660
       }
     ],
@@ -368,7 +533,7 @@
     "name": "Frogger",
     "price": 3.0,
     "totalTickets": 435353,
-    "remainingTickets": 241580,
+    "remainingTickets": 239117,
     "gameNumber": "692",
     "tiers": [
       {
@@ -398,42 +563,42 @@
       },
       {
         "prize": 50,
-        "remaining": 358,
+        "remaining": 351,
         "total": 672
       },
       {
         "prize": 30,
-        "remaining": 1352,
+        "remaining": 1338,
         "total": 2518
       },
       {
         "prize": 20,
-        "remaining": 2783,
+        "remaining": 2748,
         "total": 4980
       },
       {
         "prize": 15,
-        "remaining": 2639,
+        "remaining": 2614,
         "total": 4980
       },
       {
         "prize": 10,
-        "remaining": 5368,
+        "remaining": 5306,
         "total": 9960
       },
       {
         "prize": 6,
-        "remaining": 10925,
+        "remaining": 10801,
         "total": 19920
       },
       {
         "prize": 4,
-        "remaining": 13808,
+        "remaining": 13694,
         "total": 24900
       },
       {
         "prize": 3,
-        "remaining": 33632,
+        "remaining": 33289,
         "total": 59760
       }
     ],
@@ -443,7 +608,7 @@
     "name": "Lucky Stars",
     "price": 1.0,
     "totalTickets": 495833,
-    "remainingTickets": 380470,
+    "remainingTickets": 378053,
     "gameNumber": "685",
     "tiers": [
       {
@@ -453,37 +618,37 @@
       },
       {
         "prize": 80,
-        "remaining": 250,
+        "remaining": 247,
         "total": 347
       },
       {
         "prize": 40,
-        "remaining": 835,
+        "remaining": 829,
         "total": 1139
       },
       {
         "prize": 20,
-        "remaining": 1553,
+        "remaining": 1542,
         "total": 2079
       },
       {
         "prize": 10,
-        "remaining": 3073,
+        "remaining": 3053,
         "total": 4110
       },
       {
         "prize": 5,
-        "remaining": 14109,
+        "remaining": 14021,
         "total": 18599
       },
       {
         "prize": 2,
-        "remaining": 15805,
+        "remaining": 15700,
         "total": 20645
       },
       {
         "prize": 1,
-        "remaining": 22635,
+        "remaining": 22498,
         "total": 29007
       }
     ],
@@ -493,7 +658,7 @@
     "name": "Sizzling Riches",
     "price": 20.0,
     "totalTickets": 493016,
-    "remainingTickets": 195706,
+    "remainingTickets": 193813,
     "gameNumber": "608",
     "tiers": [
       {
@@ -508,7 +673,7 @@
       },
       {
         "prize": 5000,
-        "remaining": 4,
+        "remaining": 3,
         "total": 10
       },
       {
@@ -518,27 +683,27 @@
       },
       {
         "prize": 500,
-        "remaining": 166,
+        "remaining": 165,
         "total": 416
       },
       {
         "prize": 100,
-        "remaining": 5700,
+        "remaining": 5644,
         "total": 14618
       },
       {
         "prize": 50,
-        "remaining": 8613,
+        "remaining": 8536,
         "total": 21873
       },
       {
         "prize": 40,
-        "remaining": 17301,
+        "remaining": 17124,
         "total": 43854
       },
       {
         "prize": 20,
-        "remaining": 23530,
+        "remaining": 23307,
         "total": 58580
       }
     ],
@@ -548,7 +713,7 @@
     "name": "Cash Games",
     "price": 5.0,
     "totalTickets": 361555,
-    "remainingTickets": 227360,
+    "remainingTickets": 225650,
     "gameNumber": "575",
     "tiers": [
       {
@@ -568,47 +733,102 @@
       },
       {
         "prize": 100,
-        "remaining": 478,
+        "remaining": 472,
         "total": 797
       },
       {
         "prize": 50,
-        "remaining": 1861,
+        "remaining": 1851,
         "total": 3076
       },
       {
         "prize": 20,
-        "remaining": 3756,
+        "remaining": 3722,
         "total": 6078
       },
       {
         "prize": 15,
-        "remaining": 7477,
+        "remaining": 7407,
         "total": 12092
       },
       {
         "prize": 10,
-        "remaining": 22673,
+        "remaining": 22509,
         "total": 36356
       },
       {
         "prize": 5,
-        "remaining": 27146,
+        "remaining": 26953,
         "total": 42411
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/08/575-1.jpg"
   },
   {
+    "name": "Spicy Hot Riches",
+    "price": 5.0,
+    "totalTickets": 463276,
+    "remainingTickets": 325541,
+    "gameNumber": "640",
+    "tiers": [
+      {
+        "prize": 20000,
+        "remaining": 2,
+        "total": 3
+      },
+      {
+        "prize": 1000,
+        "remaining": 6,
+        "total": 8
+      },
+      {
+        "prize": 500,
+        "remaining": 19,
+        "total": 30
+      },
+      {
+        "prize": 100,
+        "remaining": 236,
+        "total": 333
+      },
+      {
+        "prize": 50,
+        "remaining": 2056,
+        "total": 2986
+      },
+      {
+        "prize": 20,
+        "remaining": 5773,
+        "total": 8274
+      },
+      {
+        "prize": 15,
+        "remaining": 17187,
+        "total": 24794
+      },
+      {
+        "prize": 10,
+        "remaining": 29118,
+        "total": 41335
+      },
+      {
+        "prize": 5,
+        "remaining": 40906,
+        "total": 57862
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/08/640.jpg"
+  },
+  {
     "name": "Zoltar\u00ae Crossword",
     "price": 15.0,
     "totalTickets": 305802,
-    "remainingTickets": 229873,
+    "remainingTickets": 228730,
     "gameNumber": "691",
     "tiers": [
       {
         "prize": 25000,
-        "remaining": 3,
+        "remaining": 2,
         "total": 4
       },
       {
@@ -633,97 +853,42 @@
       },
       {
         "prize": 100,
-        "remaining": 2094,
+        "remaining": 2085,
         "total": 2830
       },
       {
         "prize": 50,
-        "remaining": 5811,
+        "remaining": 5784,
         "total": 7820
       },
       {
         "prize": 30,
-        "remaining": 23382,
+        "remaining": 23251,
         "total": 31336
       },
       {
         "prize": 20,
-        "remaining": 23284,
+        "remaining": 23170,
         "total": 31199
       },
       {
         "prize": 15,
-        "remaining": 12042,
+        "remaining": 11988,
         "total": 15627
       },
       {
         "prize": 15,
-        "remaining": 11925,
+        "remaining": 11868,
         "total": 15647
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/08/691.jpg"
   },
   {
-    "name": "Spicy Hot Riches",
-    "price": 5.0,
-    "totalTickets": 463276,
-    "remainingTickets": 327123,
-    "gameNumber": "640",
-    "tiers": [
-      {
-        "prize": 20000,
-        "remaining": 2,
-        "total": 3
-      },
-      {
-        "prize": 1000,
-        "remaining": 6,
-        "total": 8
-      },
-      {
-        "prize": 500,
-        "remaining": 19,
-        "total": 30
-      },
-      {
-        "prize": 100,
-        "remaining": 237,
-        "total": 333
-      },
-      {
-        "prize": 50,
-        "remaining": 2065,
-        "total": 2986
-      },
-      {
-        "prize": 20,
-        "remaining": 5799,
-        "total": 8274
-      },
-      {
-        "prize": 15,
-        "remaining": 17267,
-        "total": 24794
-      },
-      {
-        "prize": 10,
-        "remaining": 29274,
-        "total": 41335
-      },
-      {
-        "prize": 5,
-        "remaining": 41097,
-        "total": 57862
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/08/640.jpg"
-  },
-  {
     "name": "$25,000 Grande",
     "price": 5.0,
     "totalTickets": 453793,
-    "remainingTickets": 281547,
+    "remainingTickets": 280092,
     "gameNumber": "690",
     "tiers": [
       {
@@ -748,42 +913,162 @@
       },
       {
         "prize": 50,
-        "remaining": 1022,
+        "remaining": 1018,
         "total": 1702
       },
       {
         "prize": 40,
-        "remaining": 2988,
+        "remaining": 2976,
         "total": 5006
       },
       {
         "prize": 20,
-        "remaining": 5085,
+        "remaining": 5050,
         "total": 8353
       },
       {
         "prize": 15,
-        "remaining": 10203,
+        "remaining": 10141,
         "total": 16706
       },
       {
         "prize": 10,
-        "remaining": 20520,
+        "remaining": 20429,
         "total": 33412
       },
       {
         "prize": 5,
-        "remaining": 42085,
+        "remaining": 41865,
         "total": 66824
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/07/690.jpg"
   },
   {
+    "name": "$10,000 Grande Crossword",
+    "price": 3.0,
+    "totalTickets": 475370,
+    "remainingTickets": 124885,
+    "gameNumber": "689",
+    "tiers": [
+      {
+        "prize": 10000,
+        "remaining": 1,
+        "total": 3
+      },
+      {
+        "prize": 1000,
+        "remaining": 0,
+        "total": 10
+      },
+      {
+        "prize": 100,
+        "remaining": 47,
+        "total": 252
+      },
+      {
+        "prize": 50,
+        "remaining": 165,
+        "total": 1007
+      },
+      {
+        "prize": 30,
+        "remaining": 380,
+        "total": 2072
+      },
+      {
+        "prize": 20,
+        "remaining": 938,
+        "total": 4962
+      },
+      {
+        "prize": 15,
+        "remaining": 1891,
+        "total": 9924
+      },
+      {
+        "prize": 10,
+        "remaining": 3078,
+        "total": 14886
+      },
+      {
+        "prize": 5,
+        "remaining": 8122,
+        "total": 34734
+      },
+      {
+        "prize": 3,
+        "remaining": 18846,
+        "total": 59544
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/07/689.jpg"
+  },
+  {
+    "name": "$5,000 Grande",
+    "price": 2.0,
+    "totalTickets": 446227,
+    "remainingTickets": 263714,
+    "gameNumber": "688",
+    "tiers": [
+      {
+        "prize": 5000,
+        "remaining": 3,
+        "total": 3
+      },
+      {
+        "prize": 100,
+        "remaining": 110,
+        "total": 196
+      },
+      {
+        "prize": 50,
+        "remaining": 284,
+        "total": 492
+      },
+      {
+        "prize": 40,
+        "remaining": 734,
+        "total": 1350
+      },
+      {
+        "prize": 20,
+        "remaining": 1832,
+        "total": 3288
+      },
+      {
+        "prize": 10,
+        "remaining": 5602,
+        "total": 9872
+      },
+      {
+        "prize": 5,
+        "remaining": 11359,
+        "total": 19728
+      },
+      {
+        "prize": 3,
+        "remaining": 15666,
+        "total": 26272
+      },
+      {
+        "prize": 2,
+        "remaining": 13862,
+        "total": 23036
+      },
+      {
+        "prize": 2,
+        "remaining": 23642,
+        "total": 39444
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/07/688.jpg"
+  },
+  {
     "name": "$1,000 Grande",
     "price": 1.0,
     "totalTickets": 601936,
-    "remainingTickets": 392581,
+    "remainingTickets": 390748,
     "gameNumber": "687",
     "tiers": [
       {
@@ -798,172 +1083,52 @@
       },
       {
         "prize": 40,
-        "remaining": 278,
+        "remaining": 276,
         "total": 462
       },
       {
         "prize": 30,
-        "remaining": 843,
+        "remaining": 838,
         "total": 1353
       },
       {
         "prize": 20,
-        "remaining": 1379,
+        "remaining": 1370,
         "total": 2223
       },
       {
         "prize": 10,
-        "remaining": 4160,
+        "remaining": 4137,
         "total": 6669
       },
       {
         "prize": 5,
-        "remaining": 6940,
+        "remaining": 6903,
         "total": 11115
       },
       {
         "prize": 2,
-        "remaining": 23446,
+        "remaining": 23338,
         "total": 35568
       },
       {
         "prize": 1,
-        "remaining": 27775,
+        "remaining": 27654,
         "total": 42237
       },
       {
         "prize": 1,
-        "remaining": 24817,
+        "remaining": 24703,
         "total": 37791
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/07/687.jpg"
   },
   {
-    "name": "$5,000 Grande",
-    "price": 2.0,
-    "totalTickets": 446227,
-    "remainingTickets": 265352,
-    "gameNumber": "688",
-    "tiers": [
-      {
-        "prize": 5000,
-        "remaining": 3,
-        "total": 3
-      },
-      {
-        "prize": 100,
-        "remaining": 111,
-        "total": 196
-      },
-      {
-        "prize": 50,
-        "remaining": 285,
-        "total": 492
-      },
-      {
-        "prize": 40,
-        "remaining": 741,
-        "total": 1350
-      },
-      {
-        "prize": 20,
-        "remaining": 1845,
-        "total": 3288
-      },
-      {
-        "prize": 10,
-        "remaining": 5636,
-        "total": 9872
-      },
-      {
-        "prize": 5,
-        "remaining": 11438,
-        "total": 19728
-      },
-      {
-        "prize": 3,
-        "remaining": 15768,
-        "total": 26272
-      },
-      {
-        "prize": 2,
-        "remaining": 13944,
-        "total": 23036
-      },
-      {
-        "prize": 2,
-        "remaining": 23777,
-        "total": 39444
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/07/688.jpg"
-  },
-  {
-    "name": "$10,000 Grande Crossword",
-    "price": 3.0,
-    "totalTickets": 475370,
-    "remainingTickets": 128430,
-    "gameNumber": "689",
-    "tiers": [
-      {
-        "prize": 10000,
-        "remaining": 2,
-        "total": 3
-      },
-      {
-        "prize": 1000,
-        "remaining": 0,
-        "total": 10
-      },
-      {
-        "prize": 100,
-        "remaining": 51,
-        "total": 252
-      },
-      {
-        "prize": 50,
-        "remaining": 174,
-        "total": 1007
-      },
-      {
-        "prize": 30,
-        "remaining": 397,
-        "total": 2072
-      },
-      {
-        "prize": 20,
-        "remaining": 983,
-        "total": 4962
-      },
-      {
-        "prize": 15,
-        "remaining": 1969,
-        "total": 9924
-      },
-      {
-        "prize": 10,
-        "remaining": 3193,
-        "total": 14886
-      },
-      {
-        "prize": 5,
-        "remaining": 8368,
-        "total": 34734
-      },
-      {
-        "prize": 3,
-        "remaining": 19281,
-        "total": 59544
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/07/689.jpg"
-  },
-  {
     "name": "Gold Rush",
     "price": 10.0,
     "totalTickets": 336153,
-    "remainingTickets": 210680,
+    "remainingTickets": 209781,
     "gameNumber": "680",
     "tiers": [
       {
@@ -978,32 +1143,32 @@
       },
       {
         "prize": 500,
-        "remaining": 95,
+        "remaining": 93,
         "total": 154
       },
       {
         "prize": 100,
-        "remaining": 1486,
+        "remaining": 1479,
         "total": 2434
       },
       {
         "prize": 50,
-        "remaining": 7438,
+        "remaining": 7400,
         "total": 12064
       },
       {
         "prize": 20,
-        "remaining": 7578,
+        "remaining": 7542,
         "total": 12119
       },
       {
         "prize": 15,
-        "remaining": 22678,
+        "remaining": 22596,
         "total": 36136
       },
       {
         "prize": 10,
-        "remaining": 26600,
+        "remaining": 26484,
         "total": 42198
       }
     ],
@@ -1013,7 +1178,7 @@
     "name": "LOTERIA\u2122 Super Grande!",
     "price": 5.0,
     "totalTickets": 981895,
-    "remainingTickets": 668105,
+    "remainingTickets": 665687,
     "gameNumber": "645",
     "tiers": [
       {
@@ -1048,42 +1213,42 @@
       },
       {
         "prize": 100,
-        "remaining": 660,
+        "remaining": 659,
         "total": 997
       },
       {
         "prize": 50,
-        "remaining": 1551,
+        "remaining": 1543,
         "total": 2349
       },
       {
         "prize": 40,
-        "remaining": 2186,
+        "remaining": 2181,
         "total": 3359
       },
       {
         "prize": 30,
-        "remaining": 3304,
+        "remaining": 3294,
         "total": 5027
       },
       {
         "prize": 20,
-        "remaining": 11171,
+        "remaining": 11128,
         "total": 16725
       },
       {
         "prize": 15,
-        "remaining": 33622,
+        "remaining": 33512,
         "total": 50165
       },
       {
         "prize": 10,
-        "remaining": 45553,
+        "remaining": 45387,
         "total": 66919
       },
       {
         "prize": 5,
-        "remaining": 80662,
+        "remaining": 80357,
         "total": 117095
       }
     ],
@@ -1093,7 +1258,7 @@
     "name": "Red Hot Double Doubler",
     "price": 1.0,
     "totalTickets": 610267,
-    "remainingTickets": 301449,
+    "remainingTickets": 299396,
     "gameNumber": "674",
     "tiers": [
       {
@@ -1118,47 +1283,47 @@
       },
       {
         "prize": 50,
-        "remaining": 205,
+        "remaining": 201,
         "total": 454
       },
       {
         "prize": 40,
-        "remaining": 302,
+        "remaining": 295,
         "total": 692
       },
       {
         "prize": 20,
-        "remaining": 985,
+        "remaining": 976,
         "total": 2258
       },
       {
         "prize": 10,
-        "remaining": 2031,
+        "remaining": 2017,
         "total": 4516
       },
       {
         "prize": 8,
-        "remaining": 2086,
+        "remaining": 2063,
         "total": 4516
       },
       {
         "prize": 4,
-        "remaining": 8548,
+        "remaining": 8499,
         "total": 18064
       },
       {
         "prize": 2,
-        "remaining": 8826,
+        "remaining": 8767,
         "total": 18064
       },
       {
         "prize": 1,
-        "remaining": 30745,
+        "remaining": 30551,
         "total": 60966
       },
       {
         "prize": 1,
-        "remaining": 13766,
+        "remaining": 13665,
         "total": 27096
       }
     ],
@@ -1168,7 +1333,7 @@
     "name": "100X",
     "price": 20.0,
     "totalTickets": 418546,
-    "remainingTickets": 120036,
+    "remainingTickets": 118826,
     "gameNumber": "628",
     "tiers": [
       {
@@ -1198,22 +1363,22 @@
       },
       {
         "prize": 100,
-        "remaining": 3059,
+        "remaining": 3023,
         "total": 12509
       },
       {
         "prize": 50,
-        "remaining": 6914,
+        "remaining": 6836,
         "total": 25018
       },
       {
         "prize": 40,
-        "remaining": 9965,
+        "remaining": 9856,
         "total": 37520
       },
       {
         "prize": 20,
-        "remaining": 15939,
+        "remaining": 15800,
         "total": 50050
       }
     ],
@@ -1223,7 +1388,7 @@
     "name": "Crossword Tripler",
     "price": 3.0,
     "totalTickets": 1585931,
-    "remainingTickets": 935139,
+    "remainingTickets": 930821,
     "gameNumber": "682",
     "tiers": [
       {
@@ -1238,42 +1403,42 @@
       },
       {
         "prize": 100,
-        "remaining": 492,
+        "remaining": 487,
         "total": 899
       },
       {
         "prize": 50,
-        "remaining": 1222,
+        "remaining": 1214,
         "total": 2239
       },
       {
         "prize": 30,
-        "remaining": 4643,
+        "remaining": 4623,
         "total": 8415
       },
       {
         "prize": 20,
-        "remaining": 9175,
+        "remaining": 9116,
         "total": 16635
       },
       {
         "prize": 15,
-        "remaining": 18604,
+        "remaining": 18511,
         "total": 33516
       },
       {
         "prize": 10,
-        "remaining": 27946,
+        "remaining": 27812,
         "total": 50150
       },
       {
         "prize": 5,
-        "remaining": 66893,
+        "remaining": 66568,
         "total": 117019
       },
       {
         "prize": 3,
-        "remaining": 124349,
+        "remaining": 123823,
         "total": 200744
       }
     ],
@@ -1283,7 +1448,7 @@
     "name": "I Love Cash",
     "price": 2.0,
     "totalTickets": 438998,
-    "remainingTickets": 207115,
+    "remainingTickets": 205710,
     "gameNumber": "686",
     "tiers": [
       {
@@ -1293,7 +1458,7 @@
       },
       {
         "prize": 100,
-        "remaining": 68,
+        "remaining": 66,
         "total": 169
       },
       {
@@ -1303,37 +1468,37 @@
       },
       {
         "prize": 40,
-        "remaining": 437,
+        "remaining": 433,
         "total": 993
       },
       {
         "prize": 20,
-        "remaining": 1401,
+        "remaining": 1395,
         "total": 3284
       },
       {
         "prize": 10,
-        "remaining": 4331,
+        "remaining": 4292,
         "total": 9848
       },
       {
         "prize": 5,
-        "remaining": 8980,
+        "remaining": 8905,
         "total": 19704
       },
       {
         "prize": 3,
-        "remaining": 12473,
+        "remaining": 12398,
         "total": 26288
       },
       {
         "prize": 2,
-        "remaining": 11187,
+        "remaining": 11100,
         "total": 22960
       },
       {
         "prize": 2,
-        "remaining": 19040,
+        "remaining": 18933,
         "total": 39432
       }
     ],
@@ -1343,7 +1508,7 @@
     "name": "Xtra Bonus",
     "price": 1.0,
     "totalTickets": 537935,
-    "remainingTickets": 260607,
+    "remainingTickets": 259116,
     "gameNumber": "650",
     "tiers": [
       {
@@ -1358,37 +1523,37 @@
       },
       {
         "prize": 50,
-        "remaining": 293,
+        "remaining": 289,
         "total": 716
       },
       {
         "prize": 20,
-        "remaining": 872,
+        "remaining": 867,
         "total": 2006
       },
       {
         "prize": 10,
-        "remaining": 2624,
+        "remaining": 2606,
         "total": 6018
       },
       {
         "prize": 5,
-        "remaining": 4467,
+        "remaining": 4437,
         "total": 10030
       },
       {
         "prize": 2,
-        "remaining": 15425,
+        "remaining": 15346,
         "total": 32096
       },
       {
         "prize": 1,
-        "remaining": 17070,
+        "remaining": 16975,
         "total": 34102
       },
       {
         "prize": 1,
-        "remaining": 18890,
+        "remaining": 18779,
         "total": 38114
       }
     ],
@@ -1398,7 +1563,7 @@
     "name": "Bingo Extra",
     "price": 3.0,
     "totalTickets": 922985,
-    "remainingTickets": 456671,
+    "remainingTickets": 453711,
     "gameNumber": "683",
     "tiers": [
       {
@@ -1413,52 +1578,162 @@
       },
       {
         "prize": 100,
-        "remaining": 585,
+        "remaining": 578,
         "total": 1329
       },
       {
         "prize": 50,
-        "remaining": 1460,
+        "remaining": 1450,
         "total": 3335
       },
       {
         "prize": 20,
-        "remaining": 4561,
+        "remaining": 4536,
         "total": 9964
       },
       {
         "prize": 15,
-        "remaining": 4579,
+        "remaining": 4545,
         "total": 9967
       },
       {
         "prize": 10,
-        "remaining": 18593,
+        "remaining": 18472,
         "total": 39853
       },
       {
         "prize": 5,
-        "remaining": 39610,
+        "remaining": 39343,
         "total": 79709
       },
       {
         "prize": 3,
-        "remaining": 30654,
+        "remaining": 30458,
         "total": 59768
       },
       {
         "prize": 3,
-        "remaining": 25514,
+        "remaining": 25360,
         "total": 49836
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/683-1.jpg"
   },
   {
+    "name": "Aces High",
+    "price": 1.0,
+    "totalTickets": 597030,
+    "remainingTickets": 213627,
+    "gameNumber": "649",
+    "tiers": [
+      {
+        "prize": 500,
+        "remaining": 4,
+        "total": 16
+      },
+      {
+        "prize": 100,
+        "remaining": 50,
+        "total": 183
+      },
+      {
+        "prize": 30,
+        "remaining": 352,
+        "total": 1163
+      },
+      {
+        "prize": 20,
+        "remaining": 630,
+        "total": 2262
+      },
+      {
+        "prize": 10,
+        "remaining": 2044,
+        "total": 6826
+      },
+      {
+        "prize": 5,
+        "remaining": 5046,
+        "total": 15890
+      },
+      {
+        "prize": 2,
+        "remaining": 7942,
+        "total": 22700
+      },
+      {
+        "prize": 1,
+        "remaining": 17063,
+        "total": 45418
+      },
+      {
+        "prize": 1,
+        "remaining": 16094,
+        "total": 43112
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/649-1.jpg"
+  },
+  {
+    "name": "Fast Cash",
+    "price": 2.0,
+    "totalTickets": 448289,
+    "remainingTickets": 195208,
+    "gameNumber": "655",
+    "tiers": [
+      {
+        "prize": 500,
+        "remaining": 9,
+        "total": 20
+      },
+      {
+        "prize": 100,
+        "remaining": 81,
+        "total": 198
+      },
+      {
+        "prize": 50,
+        "remaining": 665,
+        "total": 1679
+      },
+      {
+        "prize": 20,
+        "remaining": 1318,
+        "total": 3303
+      },
+      {
+        "prize": 10,
+        "remaining": 4057,
+        "total": 9909
+      },
+      {
+        "prize": 5,
+        "remaining": 8348,
+        "total": 19818
+      },
+      {
+        "prize": 3,
+        "remaining": 11551,
+        "total": 26424
+      },
+      {
+        "prize": 2,
+        "remaining": 17653,
+        "total": 39636
+      },
+      {
+        "prize": 2,
+        "remaining": 10361,
+        "total": 23121
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/655.jpg"
+  },
+  {
     "name": "Cash Bonanza",
     "price": 20.0,
     "totalTickets": 344005,
-    "remainingTickets": 175393,
+    "remainingTickets": 174542,
     "gameNumber": "643",
     "tiers": [
       {
@@ -1478,247 +1753,32 @@
       },
       {
         "prize": 200,
-        "remaining": 908,
+        "remaining": 901,
         "total": 1813
       },
       {
         "prize": 100,
-        "remaining": 6106,
+        "remaining": 6070,
         "total": 12156
       },
       {
         "prize": 50,
-        "remaining": 18428,
+        "remaining": 18344,
         "total": 36473
       },
       {
         "prize": 20,
-        "remaining": 25063,
+        "remaining": 24945,
         "total": 48611
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/643.jpg"
   },
   {
-    "name": "Fast Cash",
-    "price": 2.0,
-    "totalTickets": 448289,
-    "remainingTickets": 196407,
-    "gameNumber": "655",
-    "tiers": [
-      {
-        "prize": 500,
-        "remaining": 9,
-        "total": 20
-      },
-      {
-        "prize": 100,
-        "remaining": 81,
-        "total": 198
-      },
-      {
-        "prize": 50,
-        "remaining": 671,
-        "total": 1679
-      },
-      {
-        "prize": 20,
-        "remaining": 1330,
-        "total": 3303
-      },
-      {
-        "prize": 10,
-        "remaining": 4082,
-        "total": 9909
-      },
-      {
-        "prize": 5,
-        "remaining": 8406,
-        "total": 19818
-      },
-      {
-        "prize": 3,
-        "remaining": 11622,
-        "total": 26424
-      },
-      {
-        "prize": 2,
-        "remaining": 17757,
-        "total": 39636
-      },
-      {
-        "prize": 2,
-        "remaining": 10417,
-        "total": 23121
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/655.jpg"
-  },
-  {
-    "name": "Aces High",
-    "price": 1.0,
-    "totalTickets": 597030,
-    "remainingTickets": 215008,
-    "gameNumber": "649",
-    "tiers": [
-      {
-        "prize": 500,
-        "remaining": 4,
-        "total": 16
-      },
-      {
-        "prize": 100,
-        "remaining": 50,
-        "total": 183
-      },
-      {
-        "prize": 30,
-        "remaining": 359,
-        "total": 1163
-      },
-      {
-        "prize": 20,
-        "remaining": 635,
-        "total": 2262
-      },
-      {
-        "prize": 10,
-        "remaining": 2056,
-        "total": 6826
-      },
-      {
-        "prize": 5,
-        "remaining": 5073,
-        "total": 15890
-      },
-      {
-        "prize": 2,
-        "remaining": 7998,
-        "total": 22700
-      },
-      {
-        "prize": 1,
-        "remaining": 17161,
-        "total": 45418
-      },
-      {
-        "prize": 1,
-        "remaining": 16207,
-        "total": 43112
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/649-1.jpg"
-  },
-  {
-    "name": "777",
-    "price": 2.0,
-    "totalTickets": 433720,
-    "remainingTickets": 95126,
-    "gameNumber": "654",
-    "tiers": [
-      {
-        "prize": 7000,
-        "remaining": 1,
-        "total": 3
-      },
-      {
-        "prize": 100,
-        "remaining": 32,
-        "total": 246
-      },
-      {
-        "prize": 40,
-        "remaining": 220,
-        "total": 1603
-      },
-      {
-        "prize": 20,
-        "remaining": 567,
-        "total": 3198
-      },
-      {
-        "prize": 10,
-        "remaining": 1909,
-        "total": 9608
-      },
-      {
-        "prize": 5,
-        "remaining": 3630,
-        "total": 19188
-      },
-      {
-        "prize": 3,
-        "remaining": 5653,
-        "total": 25528
-      },
-      {
-        "prize": 2,
-        "remaining": 9021,
-        "total": 38384
-      },
-      {
-        "prize": 2,
-        "remaining": 5319,
-        "total": 22392
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/654.jpg"
-  },
-  {
-    "name": "Triple Red 777s",
-    "price": 10.0,
-    "totalTickets": 348253,
-    "remainingTickets": 142881,
-    "gameNumber": "679",
-    "tiers": [
-      {
-        "prize": 20000,
-        "remaining": 2,
-        "total": 3
-      },
-      {
-        "prize": 5000,
-        "remaining": 2,
-        "total": 6
-      },
-      {
-        "prize": 500,
-        "remaining": 34,
-        "total": 81
-      },
-      {
-        "prize": 100,
-        "remaining": 911,
-        "total": 2502
-      },
-      {
-        "prize": 50,
-        "remaining": 4489,
-        "total": 12553
-      },
-      {
-        "prize": 20,
-        "remaining": 4966,
-        "total": 12577
-      },
-      {
-        "prize": 15,
-        "remaining": 15748,
-        "total": 37638
-      },
-      {
-        "prize": 10,
-        "remaining": 18683,
-        "total": 43919
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/679.jpg"
-  },
-  {
     "name": "Legends of Lucha Libre\u00ae",
     "price": 5.0,
     "totalTickets": 509935,
-    "remainingTickets": 134613,
+    "remainingTickets": 133121,
     "gameNumber": "663",
     "tiers": [
       {
@@ -1743,47 +1803,152 @@
       },
       {
         "prize": 100,
-        "remaining": 136,
+        "remaining": 135,
         "total": 596
       },
       {
         "prize": 50,
-        "remaining": 393,
+        "remaining": 390,
         "total": 1678
       },
       {
         "prize": 40,
-        "remaining": 1155,
+        "remaining": 1134,
         "total": 4983
       },
       {
         "prize": 20,
-        "remaining": 2049,
+        "remaining": 2027,
         "total": 8315
       },
       {
         "prize": 15,
-        "remaining": 4050,
+        "remaining": 3992,
         "total": 16617
       },
       {
         "prize": 10,
-        "remaining": 12968,
+        "remaining": 12840,
         "total": 49574
       },
       {
         "prize": 5,
-        "remaining": 16158,
+        "remaining": 15982,
         "total": 58035
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/663-1.jpg"
   },
   {
+    "name": "Triple Red 777s",
+    "price": 10.0,
+    "totalTickets": 348253,
+    "remainingTickets": 141896,
+    "gameNumber": "679",
+    "tiers": [
+      {
+        "prize": 20000,
+        "remaining": 2,
+        "total": 3
+      },
+      {
+        "prize": 5000,
+        "remaining": 2,
+        "total": 6
+      },
+      {
+        "prize": 500,
+        "remaining": 34,
+        "total": 81
+      },
+      {
+        "prize": 100,
+        "remaining": 903,
+        "total": 2502
+      },
+      {
+        "prize": 50,
+        "remaining": 4451,
+        "total": 12553
+      },
+      {
+        "prize": 20,
+        "remaining": 4935,
+        "total": 12577
+      },
+      {
+        "prize": 15,
+        "remaining": 15643,
+        "total": 37638
+      },
+      {
+        "prize": 10,
+        "remaining": 18556,
+        "total": 43919
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/679.jpg"
+  },
+  {
+    "name": "777",
+    "price": 2.0,
+    "totalTickets": 433720,
+    "remainingTickets": 94306,
+    "gameNumber": "654",
+    "tiers": [
+      {
+        "prize": 7000,
+        "remaining": 1,
+        "total": 3
+      },
+      {
+        "prize": 100,
+        "remaining": 32,
+        "total": 246
+      },
+      {
+        "prize": 40,
+        "remaining": 218,
+        "total": 1603
+      },
+      {
+        "prize": 20,
+        "remaining": 561,
+        "total": 3198
+      },
+      {
+        "prize": 10,
+        "remaining": 1890,
+        "total": 9608
+      },
+      {
+        "prize": 5,
+        "remaining": 3586,
+        "total": 19188
+      },
+      {
+        "prize": 3,
+        "remaining": 5613,
+        "total": 25528
+      },
+      {
+        "prize": 2,
+        "remaining": 8947,
+        "total": 38384
+      },
+      {
+        "prize": 2,
+        "remaining": 5277,
+        "total": 22392
+      }
+    ],
+    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/04/654.jpg"
+  },
+  {
     "name": "Dinero Loco",
     "price": 1.0,
     "totalTickets": 608276,
-    "remainingTickets": 235621,
+    "remainingTickets": 234541,
     "gameNumber": "673",
     "tiers": [
       {
@@ -1798,37 +1963,37 @@
       },
       {
         "prize": 40,
-        "remaining": 377,
+        "remaining": 376,
         "total": 1186
       },
       {
         "prize": 20,
-        "remaining": 730,
+        "remaining": 728,
         "total": 2266
       },
       {
         "prize": 10,
-        "remaining": 1553,
+        "remaining": 1549,
         "total": 4532
       },
       {
         "prize": 5,
-        "remaining": 4560,
+        "remaining": 4537,
         "total": 13596
       },
       {
         "prize": 2,
-        "remaining": 16942,
+        "remaining": 16868,
         "total": 40788
       },
       {
         "prize": 1,
-        "remaining": 14976,
+        "remaining": 14900,
         "total": 38522
       },
       {
         "prize": 1,
-        "remaining": 14894,
+        "remaining": 14826,
         "total": 38522
       }
     ],
@@ -1838,7 +2003,7 @@
     "name": "Crossword Deluxe",
     "price": 5.0,
     "totalTickets": 564849,
-    "remainingTickets": 80837,
+    "remainingTickets": 79389,
     "gameNumber": "676",
     "tiers": [
       {
@@ -1853,37 +2018,37 @@
       },
       {
         "prize": 100,
-        "remaining": 24,
+        "remaining": 22,
         "total": 596
       },
       {
         "prize": 40,
-        "remaining": 594,
+        "remaining": 567,
         "total": 10148
       },
       {
         "prize": 20,
-        "remaining": 761,
+        "remaining": 736,
         "total": 10112
       },
       {
         "prize": 15,
-        "remaining": 1494,
+        "remaining": 1445,
         "total": 20293
       },
       {
         "prize": 10,
-        "remaining": 4995,
+        "remaining": 4878,
         "total": 45721
       },
       {
         "prize": 5,
-        "remaining": 6193,
+        "remaining": 6124,
         "total": 30460
       },
       {
         "prize": 5,
-        "remaining": 8549,
+        "remaining": 8433,
         "total": 40619
       }
     ],
@@ -1893,7 +2058,7 @@
     "name": "Lots of Cash",
     "price": 5.0,
     "totalTickets": 445892,
-    "remainingTickets": 119290,
+    "remainingTickets": 118358,
     "gameNumber": "666",
     "tiers": [
       {
@@ -1913,27 +2078,27 @@
       },
       {
         "prize": 100,
-        "remaining": 78,
+        "remaining": 77,
         "total": 340
       },
       {
         "prize": 40,
-        "remaining": 1818,
+        "remaining": 1804,
         "total": 8310
       },
       {
         "prize": 20,
-        "remaining": 3957,
+        "remaining": 3922,
         "total": 16620
       },
       {
         "prize": 10,
-        "remaining": 9309,
+        "remaining": 9213,
         "total": 37397
       },
       {
         "prize": 5,
-        "remaining": 19390,
+        "remaining": 19266,
         "total": 66476
       }
     ],
@@ -1943,7 +2108,7 @@
     "name": "7-11-21\u00ae Tripler",
     "price": 2.0,
     "totalTickets": 452507,
-    "remainingTickets": 97806,
+    "remainingTickets": 97275,
     "gameNumber": "671",
     "tiers": [
       {
@@ -1958,37 +2123,37 @@
       },
       {
         "prize": 30,
-        "remaining": 527,
+        "remaining": 523,
         "total": 3342
       },
       {
         "prize": 20,
-        "remaining": 503,
+        "remaining": 501,
         "total": 3322
       },
       {
         "prize": 10,
-        "remaining": 1145,
+        "remaining": 1133,
         "total": 6648
       },
       {
         "prize": 5,
-        "remaining": 3160,
+        "remaining": 3138,
         "total": 16631
       },
       {
         "prize": 3,
-        "remaining": 7989,
+        "remaining": 7949,
         "total": 36633
       },
       {
         "prize": 2,
-        "remaining": 6200,
+        "remaining": 6165,
         "total": 26643
       },
       {
         "prize": 2,
-        "remaining": 7143,
+        "remaining": 7113,
         "total": 29970
       }
     ],
@@ -1998,7 +2163,7 @@
     "name": "Great 8s",
     "price": 1.0,
     "totalTickets": 547610,
-    "remainingTickets": 99295,
+    "remainingTickets": 98944,
     "gameNumber": "651",
     "tiers": [
       {
@@ -2013,7 +2178,7 @@
       },
       {
         "prize": 50,
-        "remaining": 63,
+        "remaining": 62,
         "total": 527
       },
       {
@@ -2023,37 +2188,37 @@
       },
       {
         "prize": 15,
-        "remaining": 230,
+        "remaining": 228,
         "total": 2034
       },
       {
         "prize": 10,
-        "remaining": 300,
+        "remaining": 299,
         "total": 2084
       },
       {
         "prize": 5,
-        "remaining": 1138,
+        "remaining": 1133,
         "total": 8201
       },
       {
         "prize": 3,
-        "remaining": 3251,
+        "remaining": 3240,
         "total": 20470
       },
       {
         "prize": 2,
-        "remaining": 3627,
+        "remaining": 3614,
         "total": 20470
       },
       {
         "prize": 1,
-        "remaining": 7477,
+        "remaining": 7453,
         "total": 36891
       },
       {
         "prize": 1,
-        "remaining": 7167,
+        "remaining": 7141,
         "total": 36801
       }
     ],
@@ -2063,7 +2228,7 @@
     "name": "Fiery 5s",
     "price": 5.0,
     "totalTickets": 433875,
-    "remainingTickets": 47469,
+    "remainingTickets": 47408,
     "gameNumber": "677",
     "tiers": [
       {
@@ -2093,82 +2258,27 @@
       },
       {
         "prize": 15,
-        "remaining": 1571,
+        "remaining": 1569,
         "total": 16154
       },
       {
         "prize": 10,
-        "remaining": 3266,
+        "remaining": 3258,
         "total": 32290
       },
       {
         "prize": 5,
-        "remaining": 7879,
+        "remaining": 7871,
         "total": 64652
       }
     ],
     "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/01/677.jpg"
   },
   {
-    "name": "Betty Boop\u2122",
-    "price": 2.0,
-    "totalTickets": 927261,
-    "remainingTickets": 414786,
-    "gameNumber": "670",
-    "tiers": [
-      {
-        "prize": 5000,
-        "remaining": 2,
-        "total": 4
-      },
-      {
-        "prize": 100,
-        "remaining": 202,
-        "total": 512
-      },
-      {
-        "prize": 40,
-        "remaining": 2644,
-        "total": 6672
-      },
-      {
-        "prize": 20,
-        "remaining": 2685,
-        "total": 6672
-      },
-      {
-        "prize": 10,
-        "remaining": 5524,
-        "total": 13344
-      },
-      {
-        "prize": 5,
-        "remaining": 11499,
-        "total": 26688
-      },
-      {
-        "prize": 3,
-        "remaining": 35964,
-        "total": 80064
-      },
-      {
-        "prize": 2,
-        "remaining": 24483,
-        "total": 53376
-      },
-      {
-        "prize": 2,
-        "remaining": 27656,
-        "total": 60048
-      }
-    ],
-    "imageUrl": "https://www.nmlottery.com/wp-content/uploads/2026/01/670-3.jpg"
-  },
-  {
     "name": "MYSTERY CROSSWORD",
     "price": 10.0,
     "totalTickets": 347427,
-    "remainingTickets": 130817,
+    "remainingTickets": 130150,
     "gameNumber": "675",
     "tiers": [
       {
@@ -2178,42 +2288,42 @@
       },
       {
         "prize": 100,
-        "remaining": 240,
+        "remaining": 239,
         "total": 756
       },
       {
         "prize": 50,
-        "remaining": 928,
+        "remaining": 919,
         "total": 2778
       },
       {
         "prize": 40,
-        "remaining": 2081,
+        "remaining": 2062,
         "total": 6273
       },
       {
         "prize": 30,
-        "remaining": 2058,
+        "remaining": 2045,
         "total": 6244
       },
       {
         "prize": 20,
-        "remaining": 8730,
+        "remaining": 8672,
         "total": 24932
       },
       {
         "prize": 15,
-        "remaining": 13184,
+        "remaining": 13127,
         "total": 37308
       },
       {
         "prize": 10,
-        "remaining": 5074,
+        "remaining": 5048,
         "total": 12402
       },
       {
         "prize": 10,
-        "remaining": 15909,
+        "remaining": 15846,
         "total": 37326
       }
     ],
@@ -2223,7 +2333,7 @@
     "name": "M\u00e1s Dinero",
     "price": 10.0,
     "totalTickets": 330658,
-    "remainingTickets": 48517,
+    "remainingTickets": 47847,
     "gameNumber": "672",
     "tiers": [
       {
@@ -2238,27 +2348,27 @@
       },
       {
         "prize": 100,
-        "remaining": 104,
+        "remaining": 101,
         "total": 1062
       },
       {
         "prize": 50,
-        "remaining": 1251,
+        "remaining": 1222,
         "total": 12363
       },
       {
         "prize": 20,
-        "remaining": 2991,
+        "remaining": 2930,
         "total": 24755
       },
       {
         "prize": 15,
-        "remaining": 3940,
+        "remaining": 3894,
         "total": 24726
       },
       {
         "prize": 10,
-        "remaining": 8198,
+        "remaining": 8109,
         "total": 49394
       }
     ],
@@ -2268,7 +2378,7 @@
     "name": "Lucky Numbers",
     "price": 3.0,
     "totalTickets": 440982,
-    "remainingTickets": 45718,
+    "remainingTickets": 45662,
     "gameNumber": "646",
     "tiers": [
       {
@@ -2303,17 +2413,17 @@
       },
       {
         "prize": 10,
-        "remaining": 1190,
+        "remaining": 1187,
         "total": 14908
       },
       {
         "prize": 4,
-        "remaining": 3820,
+        "remaining": 3815,
         "total": 34848
       },
       {
         "prize": 3,
-        "remaining": 6979,
+        "remaining": 6971,
         "total": 59673
       }
     ],
@@ -2323,7 +2433,7 @@
     "name": "Tic Tac Multiplier",
     "price": 1.0,
     "totalTickets": 560123,
-    "remainingTickets": 101948,
+    "remainingTickets": 101887,
     "gameNumber": "647",
     "tiers": [
       {
@@ -2343,7 +2453,7 @@
       },
       {
         "prize": 50,
-        "remaining": 65,
+        "remaining": 64,
         "total": 647
       },
       {
@@ -2353,27 +2463,27 @@
       },
       {
         "prize": 10,
-        "remaining": 471,
+        "remaining": 470,
         "total": 4242
       },
       {
         "prize": 5,
-        "remaining": 1506,
+        "remaining": 1505,
         "total": 10570
       },
       {
         "prize": 2,
-        "remaining": 6623,
+        "remaining": 6617,
         "total": 38052
       },
       {
         "prize": 1,
-        "remaining": 7266,
+        "remaining": 7264,
         "total": 35938
       },
       {
         "prize": 1,
-        "remaining": 7175,
+        "remaining": 7172,
         "total": 35938
       }
     ],
@@ -2383,7 +2493,7 @@
     "name": "Merry Money 5X",
     "price": 2.0,
     "totalTickets": 446813,
-    "remainingTickets": 115541,
+    "remainingTickets": 115516,
     "gameNumber": "668",
     "tiers": [
       {
@@ -2418,17 +2528,17 @@
       },
       {
         "prize": 3,
-        "remaining": 7696,
+        "remaining": 7693,
         "total": 29868
       },
       {
         "prize": 2,
-        "remaining": 12707,
+        "remaining": 12705,
         "total": 46472
       },
       {
         "prize": 2,
-        "remaining": 6535,
+        "remaining": 6533,
         "total": 23260
       }
     ],
@@ -2438,7 +2548,7 @@
     "name": "Merry Money",
     "price": 1.0,
     "totalTickets": 584490,
-    "remainingTickets": 168724,
+    "remainingTickets": 168698,
     "gameNumber": "661",
     "tiers": [
       {
@@ -2453,17 +2563,17 @@
       },
       {
         "prize": 5,
-        "remaining": 4286,
+        "remaining": 4284,
         "total": 18853
       },
       {
         "prize": 2,
-        "remaining": 10250,
+        "remaining": 10248,
         "total": 31480
       },
       {
         "prize": 1,
-        "remaining": 22402,
+        "remaining": 22400,
         "total": 75574
       }
     ],
@@ -2473,7 +2583,7 @@
     "name": "Neon 7",
     "price": 5.0,
     "totalTickets": 401741,
-    "remainingTickets": 64191,
+    "remainingTickets": 63667,
     "gameNumber": "665",
     "tiers": [
       {
@@ -2488,27 +2598,27 @@
       },
       {
         "prize": 70,
-        "remaining": 65,
+        "remaining": 63,
         "total": 575
       },
       {
         "prize": 35,
-        "remaining": 634,
+        "remaining": 624,
         "total": 4822
       },
       {
         "prize": 20,
-        "remaining": 2228,
+        "remaining": 2203,
         "total": 15928
       },
       {
         "prize": 10,
-        "remaining": 7386,
+        "remaining": 7327,
         "total": 47784
       },
       {
         "prize": 5,
-        "remaining": 9639,
+        "remaining": 9572,
         "total": 55748
       }
     ],
@@ -2518,7 +2628,7 @@
     "name": "Creepy Cash",
     "price": 2.0,
     "totalTickets": 228540,
-    "remainingTickets": 29086,
+    "remainingTickets": 29072,
     "gameNumber": "656",
     "tiers": [
       {
@@ -2553,17 +2663,17 @@
       },
       {
         "prize": 3,
-        "remaining": 2207,
+        "remaining": 2205,
         "total": 16525
       },
       {
         "prize": 2,
-        "remaining": 2603,
+        "remaining": 2602,
         "total": 18172
       },
       {
         "prize": 2,
-        "remaining": 1685,
+        "remaining": 1684,
         "total": 11569
       }
     ],
@@ -2573,7 +2683,7 @@
     "name": "The Return of the Pink Panther\u2122 Crossword",
     "price": 15.0,
     "totalTickets": 274285,
-    "remainingTickets": 30552,
+    "remainingTickets": 30539,
     "gameNumber": "601",
     "tiers": [
       {
@@ -2603,12 +2713,12 @@
       },
       {
         "prize": 50,
-        "remaining": 748,
+        "remaining": 747,
         "total": 10241
       },
       {
         "prize": 30,
-        "remaining": 2944,
+        "remaining": 2942,
         "total": 30266
       },
       {
@@ -2618,12 +2728,12 @@
       },
       {
         "prize": 15,
-        "remaining": 2393,
+        "remaining": 2392,
         "total": 15131
       },
       {
         "prize": 15,
-        "remaining": 2475,
+        "remaining": 2474,
         "total": 15143
       }
     ],
@@ -2633,7 +2743,7 @@
     "name": "10X the Cash",
     "price": 2.0,
     "totalTickets": 428846,
-    "remainingTickets": 55235,
+    "remainingTickets": 55203,
     "gameNumber": "652",
     "tiers": [
       {
@@ -2663,22 +2773,22 @@
       },
       {
         "prize": 5,
-        "remaining": 1299,
+        "remaining": 1297,
         "total": 12994
       },
       {
         "prize": 3,
-        "remaining": 5141,
+        "remaining": 5137,
         "total": 38880
       },
       {
         "prize": 2,
-        "remaining": 3693,
+        "remaining": 3692,
         "total": 25920
       },
       {
         "prize": 2,
-        "remaining": 4264,
+        "remaining": 4262,
         "total": 29160
       }
     ],
@@ -2733,7 +2843,7 @@
     "name": "Hit $200",
     "price": 5.0,
     "totalTickets": 331316,
-    "remainingTickets": 18839,
+    "remainingTickets": 18832,
     "gameNumber": "659",
     "tiers": [
       {
@@ -2763,12 +2873,12 @@
       },
       {
         "prize": 10,
-        "remaining": 1249,
+        "remaining": 1248,
         "total": 24736
       },
       {
         "prize": 5,
-        "remaining": 3206,
+        "remaining": 3205,
         "total": 43288
       }
     ],
@@ -2778,12 +2888,12 @@
     "name": "Hit $50",
     "price": 2.0,
     "totalTickets": 454892,
-    "remainingTickets": 57835,
+    "remainingTickets": 57782,
     "gameNumber": "658",
     "tiers": [
       {
         "prize": 50,
-        "remaining": 191,
+        "remaining": 190,
         "total": 3360
       },
       {
@@ -2798,22 +2908,22 @@
       },
       {
         "prize": 5,
-        "remaining": 2437,
+        "remaining": 2431,
         "total": 23520
       },
       {
         "prize": 3,
-        "remaining": 3900,
+        "remaining": 3897,
         "total": 30240
       },
       {
         "prize": 2,
-        "remaining": 3866,
+        "remaining": 3865,
         "total": 26880
       },
       {
         "prize": 2,
-        "remaining": 4499,
+        "remaining": 4496,
         "total": 30240
       }
     ],
@@ -2823,7 +2933,7 @@
     "name": "Hit $25",
     "price": 1.0,
     "totalTickets": 600867,
-    "remainingTickets": 102723,
+    "remainingTickets": 102715,
     "gameNumber": "657",
     "tiers": [
       {
@@ -2848,12 +2958,12 @@
       },
       {
         "prize": 1,
-        "remaining": 7637,
+        "remaining": 7636,
         "total": 38830
       },
       {
         "prize": 1,
-        "remaining": 8200,
+        "remaining": 8199,
         "total": 43396
       }
     ],
@@ -2863,7 +2973,7 @@
     "name": "Cool Cat",
     "price": 1.0,
     "totalTickets": 563089,
-    "remainingTickets": 109847,
+    "remainingTickets": 109808,
     "gameNumber": "634",
     "tiers": [
       {
@@ -2898,17 +3008,17 @@
       },
       {
         "prize": 5,
-        "remaining": 1117,
+        "remaining": 1115,
         "total": 8216
       },
       {
         "prize": 3,
-        "remaining": 3363,
+        "remaining": 3361,
         "total": 20580
       },
       {
         "prize": 2,
-        "remaining": 3927,
+        "remaining": 3926,
         "total": 20580
       },
       {
@@ -2918,7 +3028,7 @@
       },
       {
         "prize": 1,
-        "remaining": 8079,
+        "remaining": 8075,
         "total": 37036
       }
     ],
@@ -2978,7 +3088,7 @@
     "name": "Money Rush",
     "price": 5.0,
     "totalTickets": 1008486,
-    "remainingTickets": 73115,
+    "remainingTickets": 73028,
     "gameNumber": "618",
     "tiers": [
       {
@@ -3018,17 +3128,17 @@
       },
       {
         "prize": 15,
-        "remaining": 1243,
+        "remaining": 1241,
         "total": 32863
       },
       {
         "prize": 10,
-        "remaining": 3898,
+        "remaining": 3888,
         "total": 73939
       },
       {
         "prize": 5,
-        "remaining": 12441,
+        "remaining": 12431,
         "total": 115099
       }
     ],
@@ -3088,22 +3198,22 @@
     "name": "$25, $50 or $100!",
     "price": 10.0,
     "totalTickets": 646984,
-    "remainingTickets": 147343,
+    "remainingTickets": 146213,
     "gameNumber": "624",
     "tiers": [
       {
         "prize": 100,
-        "remaining": 4746,
+        "remaining": 4711,
         "total": 21590
       },
       {
         "prize": 50,
-        "remaining": 4595,
+        "remaining": 4565,
         "total": 20430
       },
       {
         "prize": 25,
-        "remaining": 9565,
+        "remaining": 9485,
         "total": 40996
       }
     ],
