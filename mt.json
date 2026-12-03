@@ -1,5 +1,361 @@
 [
   {
+    "name": "Stocking Stuffer",
+    "price": 1.0,
+    "totalTickets": 300000,
+    "remainingTickets": 300000,
+    "gameNumber": "",
+    "tiers": [
+      {
+        "prize": 2000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 100,
+        "remaining": 11,
+        "total": 11
+      },
+      {
+        "prize": 100,
+        "remaining": 19,
+        "total": 19
+      },
+      {
+        "prize": 50,
+        "remaining": 75,
+        "total": 75
+      },
+      {
+        "prize": 50,
+        "remaining": 73,
+        "total": 73
+      },
+      {
+        "prize": 20,
+        "remaining": 313,
+        "total": 313
+      },
+      {
+        "prize": 20,
+        "remaining": 293,
+        "total": 293
+      },
+      {
+        "prize": 10,
+        "remaining": 3000,
+        "total": 3000
+      },
+      {
+        "prize": 5,
+        "remaining": 2996,
+        "total": 2996
+      },
+      {
+        "prize": 2,
+        "remaining": 20994,
+        "total": 20994
+      },
+      {
+        "prize": 1,
+        "remaining": 42017,
+        "total": 42017
+      }
+    ]
+  },
+  {
+    "name": "Snow Bank",
+    "price": 1.0,
+    "totalTickets": 300000,
+    "remainingTickets": 300000,
+    "gameNumber": "",
+    "tiers": [
+      {
+        "prize": 1000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 100,
+        "remaining": 17,
+        "total": 17
+      },
+      {
+        "prize": 100,
+        "remaining": 13,
+        "total": 13
+      },
+      {
+        "prize": 50,
+        "remaining": 32,
+        "total": 32
+      },
+      {
+        "prize": 50,
+        "remaining": 28,
+        "total": 28
+      },
+      {
+        "prize": 20,
+        "remaining": 269,
+        "total": 269
+      },
+      {
+        "prize": 20,
+        "remaining": 306,
+        "total": 306
+      },
+      {
+        "prize": 15,
+        "remaining": 153,
+        "total": 153
+      },
+      {
+        "prize": 15,
+        "remaining": 148,
+        "total": 148
+      },
+      {
+        "prize": 10,
+        "remaining": 1504,
+        "total": 1504
+      },
+      {
+        "prize": 10,
+        "remaining": 732,
+        "total": 732
+      },
+      {
+        "prize": 5,
+        "remaining": 6006,
+        "total": 6006
+      },
+      {
+        "prize": 2,
+        "remaining": 6000,
+        "total": 6000
+      },
+      {
+        "prize": 2,
+        "remaining": 9044,
+        "total": 9044
+      },
+      {
+        "prize": 1,
+        "remaining": 51020,
+        "total": 51020
+      }
+    ]
+  },
+  {
+    "name": "Holiday Money Drop",
+    "price": 2.0,
+    "totalTickets": 500000,
+    "remainingTickets": 500000,
+    "gameNumber": "",
+    "tiers": [
+      {
+        "prize": 10000,
+        "remaining": 8,
+        "total": 8
+      },
+      {
+        "prize": 1000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 1000,
+        "remaining": 8,
+        "total": 8
+      },
+      {
+        "prize": 100,
+        "remaining": 29,
+        "total": 29
+      },
+      {
+        "prize": 100,
+        "remaining": 38,
+        "total": 38
+      },
+      {
+        "prize": 50,
+        "remaining": 248,
+        "total": 248
+      },
+      {
+        "prize": 50,
+        "remaining": 261,
+        "total": 261
+      },
+      {
+        "prize": 50,
+        "remaining": 240,
+        "total": 240
+      },
+      {
+        "prize": 20,
+        "remaining": 3310,
+        "total": 3310
+      },
+      {
+        "prize": 10,
+        "remaining": 5000,
+        "total": 5000
+      },
+      {
+        "prize": 10,
+        "remaining": 7494,
+        "total": 7494
+      },
+      {
+        "prize": 4,
+        "remaining": 5046,
+        "total": 5046
+      },
+      {
+        "prize": 4,
+        "remaining": 9917,
+        "total": 9917
+      },
+      {
+        "prize": 2,
+        "remaining": 90090,
+        "total": 90090
+      }
+    ]
+  },
+  {
+    "name": "Show Me $500",
+    "price": 500.0,
+    "totalTickets": 75000000,
+    "remainingTickets": 75000000,
+    "gameNumber": "",
+    "tiers": [
+      {
+        "prize": 500,
+        "remaining": 243372,
+        "total": 243372
+      },
+      {
+        "prize": 500,
+        "remaining": 6502,
+        "total": 6502
+      },
+      {
+        "prize": 500,
+        "remaining": 23223,
+        "total": 23223
+      },
+      {
+        "prize": 500,
+        "remaining": 6967,
+        "total": 6967
+      },
+      {
+        "prize": 500,
+        "remaining": 6502,
+        "total": 6502
+      },
+      {
+        "prize": 200,
+        "remaining": 23223,
+        "total": 23223
+      },
+      {
+        "prize": 200,
+        "remaining": 44588,
+        "total": 44588
+      },
+      {
+        "prize": 200,
+        "remaining": 6038,
+        "total": 6038
+      },
+      {
+        "prize": 200,
+        "remaining": 23223,
+        "total": 23223
+      },
+      {
+        "prize": 200,
+        "remaining": 22294,
+        "total": 22294
+      },
+      {
+        "prize": 100,
+        "remaining": 91961,
+        "total": 91961
+      },
+      {
+        "prize": 100,
+        "remaining": 94284,
+        "total": 94284
+      },
+      {
+        "prize": 100,
+        "remaining": 93819,
+        "total": 93819
+      },
+      {
+        "prize": 100,
+        "remaining": 91033,
+        "total": 91033
+      },
+      {
+        "prize": 100,
+        "remaining": 91033,
+        "total": 91033
+      },
+      {
+        "prize": 50,
+        "remaining": 300036,
+        "total": 300036
+      },
+      {
+        "prize": 50,
+        "remaining": 187641,
+        "total": 187641
+      },
+      {
+        "prize": 50,
+        "remaining": 189031,
+        "total": 189031
+      },
+      {
+        "prize": 50,
+        "remaining": 186711,
+        "total": 186711
+      },
+      {
+        "prize": 50,
+        "remaining": 374813,
+        "total": 374813
+      },
+      {
+        "prize": 25,
+        "remaining": 1876407,
+        "total": 1876407
+      },
+      {
+        "prize": 25,
+        "remaining": 1873595,
+        "total": 1873595
+      },
+      {
+        "prize": 20,
+        "remaining": 1876407,
+        "total": 1876407
+      },
+      {
+        "prize": 20,
+        "remaining": 1878287,
+        "total": 1878287
+      }
+    ]
+  },
+  {
     "name": "Pizza Party Slingo\u00ae",
     "price": 3.0,
     "totalTickets": 600000,
@@ -446,233 +802,6 @@
         "prize": 50,
         "remaining": 75000,
         "total": 75000
-      }
-    ]
-  },
-  {
-    "name": "Stocking Stuffer",
-    "price": 1.0,
-    "totalTickets": 300000,
-    "remainingTickets": 300000,
-    "gameNumber": "",
-    "tiers": [
-      {
-        "prize": 2000,
-        "remaining": 4,
-        "total": 4
-      },
-      {
-        "prize": 100,
-        "remaining": 11,
-        "total": 11
-      },
-      {
-        "prize": 100,
-        "remaining": 19,
-        "total": 19
-      },
-      {
-        "prize": 50,
-        "remaining": 75,
-        "total": 75
-      },
-      {
-        "prize": 50,
-        "remaining": 73,
-        "total": 73
-      },
-      {
-        "prize": 20,
-        "remaining": 313,
-        "total": 313
-      },
-      {
-        "prize": 20,
-        "remaining": 293,
-        "total": 293
-      },
-      {
-        "prize": 10,
-        "remaining": 3000,
-        "total": 3000
-      },
-      {
-        "prize": 5,
-        "remaining": 2996,
-        "total": 2996
-      },
-      {
-        "prize": 2,
-        "remaining": 20994,
-        "total": 20994
-      },
-      {
-        "prize": 1,
-        "remaining": 42017,
-        "total": 42017
-      }
-    ]
-  },
-  {
-    "name": "Snow Bank",
-    "price": 1.0,
-    "totalTickets": 300000,
-    "remainingTickets": 300000,
-    "gameNumber": "",
-    "tiers": [
-      {
-        "prize": 1000,
-        "remaining": 4,
-        "total": 4
-      },
-      {
-        "prize": 100,
-        "remaining": 17,
-        "total": 17
-      },
-      {
-        "prize": 100,
-        "remaining": 13,
-        "total": 13
-      },
-      {
-        "prize": 50,
-        "remaining": 32,
-        "total": 32
-      },
-      {
-        "prize": 50,
-        "remaining": 28,
-        "total": 28
-      },
-      {
-        "prize": 20,
-        "remaining": 269,
-        "total": 269
-      },
-      {
-        "prize": 20,
-        "remaining": 306,
-        "total": 306
-      },
-      {
-        "prize": 15,
-        "remaining": 153,
-        "total": 153
-      },
-      {
-        "prize": 15,
-        "remaining": 148,
-        "total": 148
-      },
-      {
-        "prize": 10,
-        "remaining": 1504,
-        "total": 1504
-      },
-      {
-        "prize": 10,
-        "remaining": 732,
-        "total": 732
-      },
-      {
-        "prize": 5,
-        "remaining": 6006,
-        "total": 6006
-      },
-      {
-        "prize": 2,
-        "remaining": 6000,
-        "total": 6000
-      },
-      {
-        "prize": 2,
-        "remaining": 9044,
-        "total": 9044
-      },
-      {
-        "prize": 1,
-        "remaining": 51020,
-        "total": 51020
-      }
-    ]
-  },
-  {
-    "name": "Holiday Money Drop",
-    "price": 2.0,
-    "totalTickets": 500000,
-    "remainingTickets": 500000,
-    "gameNumber": "",
-    "tiers": [
-      {
-        "prize": 10000,
-        "remaining": 8,
-        "total": 8
-      },
-      {
-        "prize": 1000,
-        "remaining": 4,
-        "total": 4
-      },
-      {
-        "prize": 1000,
-        "remaining": 8,
-        "total": 8
-      },
-      {
-        "prize": 100,
-        "remaining": 29,
-        "total": 29
-      },
-      {
-        "prize": 100,
-        "remaining": 38,
-        "total": 38
-      },
-      {
-        "prize": 50,
-        "remaining": 248,
-        "total": 248
-      },
-      {
-        "prize": 50,
-        "remaining": 261,
-        "total": 261
-      },
-      {
-        "prize": 50,
-        "remaining": 240,
-        "total": 240
-      },
-      {
-        "prize": 20,
-        "remaining": 3310,
-        "total": 3310
-      },
-      {
-        "prize": 10,
-        "remaining": 5000,
-        "total": 5000
-      },
-      {
-        "prize": 10,
-        "remaining": 7494,
-        "total": 7494
-      },
-      {
-        "prize": 4,
-        "remaining": 5046,
-        "total": 5046
-      },
-      {
-        "prize": 4,
-        "remaining": 9917,
-        "total": 9917
-      },
-      {
-        "prize": 2,
-        "remaining": 90090,
-        "total": 90090
       }
     ]
   },
