@@ -210,12 +210,12 @@
     "name": "Deluxe Bucks",
     "price": 5.0,
     "totalTickets": 18461,
-    "remainingTickets": 11076,
+    "remainingTickets": 7384,
     "gameNumber": "531",
     "tiers": [
       {
         "prize": 12000,
-        "remaining": 3,
+        "remaining": 2,
         "total": 5
       }
     ],
@@ -240,31 +240,29 @@
     "name": "CROSSWORD X-TRA 7S",
     "price": 5.0,
     "totalTickets": 21538,
-    "remainingTickets": 3076,
+    "remainingTickets": 0,
     "gameNumber": "518",
     "tiers": [
       {
         "prize": 10000,
-        "remaining": 1,
+        "remaining": 0,
         "total": 7
       }
-    ],
-    "imageUrl": "https://www.delottery.com/Content/images/instant-lottery/DE518CVV9.jpg"
+    ]
   },
   {
     "name": "MONOPOLY 20X",
     "price": 5.0,
     "totalTickets": 18461,
-    "remainingTickets": 6153,
+    "remainingTickets": 0,
     "gameNumber": "514",
     "tiers": [
       {
         "prize": 20000,
-        "remaining": 1,
+        "remaining": 0,
         "total": 3
       }
-    ],
-    "imageUrl": "https://www.delottery.com/Content/images/instant-lottery/DE514CVv5.jpg"
+    ]
   },
   {
     "name": "CASINO Nights",
@@ -312,6 +310,21 @@
     "imageUrl": "https://www.delottery.com/Content/images/instant-lottery/DE539CVv5.jpg"
   },
   {
+    "name": "$50,000 Bonus Stars",
+    "price": 10.0,
+    "totalTickets": 15384,
+    "remainingTickets": 15384,
+    "gameNumber": "520",
+    "tiers": [
+      {
+        "prize": 50000,
+        "remaining": 2,
+        "total": 2
+      }
+    ],
+    "imageUrl": "https://www.delottery.com/Content/images/instant-lottery/DE520CV1v7.jpg"
+  },
+  {
     "name": "MONOPOLY 50X",
     "price": 10.0,
     "totalTickets": 15384,
@@ -345,12 +358,12 @@
     "name": "$50 & $100",
     "price": 10.0,
     "totalTickets": 115553,
-    "remainingTickets": 2030,
+    "remainingTickets": 1584,
     "gameNumber": "503",
     "tiers": [
       {
         "prize": 100,
-        "remaining": 132,
+        "remaining": 103,
         "total": 7511
       }
     ],
@@ -360,12 +373,12 @@
     "name": "$24K GOLD RUSH",
     "price": 10.0,
     "totalTickets": 36923,
-    "remainingTickets": 11076,
+    "remainingTickets": 7384,
     "gameNumber": "502",
     "tiers": [
       {
         "prize": 24000,
-        "remaining": 3,
+        "remaining": 2,
         "total": 10
       }
     ],
@@ -553,12 +566,12 @@
     "name": "FIRST STATE $250 BLOWOUT",
     "price": 25.0,
     "totalTickets": 166153,
-    "remainingTickets": 95122,
+    "remainingTickets": 92522,
     "gameNumber": "522",
     "tiers": [
       {
         "prize": 250,
-        "remaining": 6183,
+        "remaining": 6014,
         "total": 10800
       }
     ],

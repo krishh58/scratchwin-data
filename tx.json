@@ -100,6 +100,31 @@
     "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2782_img1.gif"
   },
   {
+    "name": "$1,000,000 Jackpot",
+    "price": 20.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "2796",
+    "tiers": [
+      {
+        "prize": 1000000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 20000,
+        "remaining": 18,
+        "total": 18
+      },
+      {
+        "prize": 2000,
+        "remaining": 333,
+        "total": 333
+      }
+    ],
+    "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2796_img1.gif"
+  },
+  {
     "name": "$1,000,000 Riches",
     "price": 10.0,
     "totalTickets": 0,
@@ -173,6 +198,31 @@
       }
     ],
     "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2577_img1.gif"
+  },
+  {
+    "name": "$200,000 Jackpot",
+    "price": 5.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "2794",
+    "tiers": [
+      {
+        "prize": 200000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 5000,
+        "remaining": 8,
+        "total": 8
+      },
+      {
+        "prize": 500,
+        "remaining": 780,
+        "total": 780
+      }
+    ],
+    "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2794_img1.gif"
   },
   {
     "name": "$250,000 50X Cashword",
@@ -323,6 +373,56 @@
       }
     ],
     "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2791_img1.gif"
+  },
+  {
+    "name": "$500,000 Jackpot",
+    "price": 10.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "2795",
+    "tiers": [
+      {
+        "prize": 500000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 10000,
+        "remaining": 7,
+        "total": 7
+      },
+      {
+        "prize": 2000,
+        "remaining": 102,
+        "total": 102
+      }
+    ],
+    "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2795_img1.gif"
+  },
+  {
+    "name": "$60,000 Jackpot Word Search",
+    "price": 3.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "2793",
+    "tiers": [
+      {
+        "prize": 60000,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 2000,
+        "remaining": 20,
+        "total": 20
+      },
+      {
+        "prize": 300,
+        "remaining": 403,
+        "total": 403
+      }
+    ],
+    "imageUrl": "https://www.texaslottery.com/export/sites/lottery/Images/scratchoffs/2793_img1.gif"
   },
   {
     "name": "100X",
