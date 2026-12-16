@@ -1,5 +1,109 @@
 [
   {
+    "name": "Can-Am\u24c7",
+    "price": 10.0,
+    "totalTickets": 1500000,
+    "remainingTickets": 1500000,
+    "gameNumber": "",
+    "tiers": [
+      {
+        "prize": 53583,
+        "remaining": 19,
+        "total": 19
+      },
+      {
+        "prize": 50000,
+        "remaining": 19,
+        "total": 19
+      },
+      {
+        "prize": 500,
+        "remaining": 56,
+        "total": 56
+      },
+      {
+        "prize": 500,
+        "remaining": 84,
+        "total": 84
+      },
+      {
+        "prize": 500,
+        "remaining": 159,
+        "total": 159
+      },
+      {
+        "prize": 250,
+        "remaining": 149,
+        "total": 149
+      },
+      {
+        "prize": 250,
+        "remaining": 149,
+        "total": 149
+      },
+      {
+        "prize": 250,
+        "remaining": 149,
+        "total": 149
+      },
+      {
+        "prize": 250,
+        "remaining": 159,
+        "total": 159
+      },
+      {
+        "prize": 100,
+        "remaining": 2965,
+        "total": 2965
+      },
+      {
+        "prize": 100,
+        "remaining": 2294,
+        "total": 2294
+      },
+      {
+        "prize": 100,
+        "remaining": 2956,
+        "total": 2956
+      },
+      {
+        "prize": 100,
+        "remaining": 2340,
+        "total": 2340
+      },
+      {
+        "prize": 50,
+        "remaining": 3785,
+        "total": 3785
+      },
+      {
+        "prize": 50,
+        "remaining": 3823,
+        "total": 3823
+      },
+      {
+        "prize": 50,
+        "remaining": 3729,
+        "total": 3729
+      },
+      {
+        "prize": 50,
+        "remaining": 14909,
+        "total": 14909
+      },
+      {
+        "prize": 25,
+        "remaining": 75150,
+        "total": 75150
+      },
+      {
+        "prize": 25,
+        "remaining": 74925,
+        "total": 74925
+      }
+    ]
+  },
+  {
     "name": "Stocking Stuffer",
     "price": 1.0,
     "totalTickets": 300000,
@@ -1164,110 +1268,6 @@
         "prize": 5,
         "remaining": 99900,
         "total": 99900
-      }
-    ]
-  },
-  {
-    "name": "Can-Am\u00ae",
-    "price": 10.0,
-    "totalTickets": 1500000,
-    "remainingTickets": 1500000,
-    "gameNumber": "",
-    "tiers": [
-      {
-        "prize": 53583,
-        "remaining": 19,
-        "total": 19
-      },
-      {
-        "prize": 50000,
-        "remaining": 19,
-        "total": 19
-      },
-      {
-        "prize": 500,
-        "remaining": 56,
-        "total": 56
-      },
-      {
-        "prize": 500,
-        "remaining": 84,
-        "total": 84
-      },
-      {
-        "prize": 500,
-        "remaining": 159,
-        "total": 159
-      },
-      {
-        "prize": 250,
-        "remaining": 149,
-        "total": 149
-      },
-      {
-        "prize": 250,
-        "remaining": 149,
-        "total": 149
-      },
-      {
-        "prize": 250,
-        "remaining": 149,
-        "total": 149
-      },
-      {
-        "prize": 250,
-        "remaining": 159,
-        "total": 159
-      },
-      {
-        "prize": 100,
-        "remaining": 2965,
-        "total": 2965
-      },
-      {
-        "prize": 100,
-        "remaining": 2294,
-        "total": 2294
-      },
-      {
-        "prize": 100,
-        "remaining": 2956,
-        "total": 2956
-      },
-      {
-        "prize": 100,
-        "remaining": 2340,
-        "total": 2340
-      },
-      {
-        "prize": 50,
-        "remaining": 3785,
-        "total": 3785
-      },
-      {
-        "prize": 50,
-        "remaining": 3823,
-        "total": 3823
-      },
-      {
-        "prize": 50,
-        "remaining": 3729,
-        "total": 3729
-      },
-      {
-        "prize": 50,
-        "remaining": 14909,
-        "total": 14909
-      },
-      {
-        "prize": 25,
-        "remaining": 75150,
-        "total": 75150
-      },
-      {
-        "prize": 25,
-        "remaining": 74925,
-        "total": 74925
       }
     ]
   },
