@@ -1,23 +1,243 @@
 [
   {
-    "name": "$50 Or $100 Series VII",
+    "name": "Lucky 7s Multiplier",
     "price": 10.0,
     "totalTickets": 0,
     "remainingTickets": 0,
-    "gameNumber": "1713",
+    "gameNumber": "1719",
     "tiers": [
       {
-        "prize": 100,
-        "remaining": 31860,
-        "total": 42193
+        "prize": 177777,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 17777,
+        "remaining": 8,
+        "total": 8
+      },
+      {
+        "prize": 7777,
+        "remaining": 18,
+        "total": 18
+      },
+      {
+        "prize": 777,
+        "remaining": 48,
+        "total": 48
+      },
+      {
+        "prize": 577,
+        "remaining": 575,
+        "total": 575
+      },
+      {
+        "prize": 277,
+        "remaining": 1530,
+        "total": 1530
+      },
+      {
+        "prize": 177,
+        "remaining": 2166,
+        "total": 2166
+      },
+      {
+        "prize": 77,
+        "remaining": 14650,
+        "total": 14650
       },
       {
         "prize": 50,
-        "remaining": 59654,
-        "total": 78787
+        "remaining": 10333,
+        "total": 10333
+      },
+      {
+        "prize": 27,
+        "remaining": 15122,
+        "total": 15122
+      },
+      {
+        "prize": 20,
+        "remaining": 45259,
+        "total": 45259
+      },
+      {
+        "prize": 17,
+        "remaining": 45221,
+        "total": 45222
+      },
+      {
+        "prize": 15,
+        "remaining": 67797,
+        "total": 67798
+      },
+      {
+        "prize": 10,
+        "remaining": 124338,
+        "total": 124339
       }
     ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/58TfU0mQosGMkDrZqYAHfS/3847e95abbdb5537a187f5e1b0f96c80/NH_1713_50_OR_100_SERIES_FINAL_12.jpg"
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/4YS3oPOxkklo65fcfFoKwJ/f094b4e2151dcb98a0de15b0c803f127/NH-1719_LUCKY_7S_MULTIPLIER_FINAL.jpg"
+  },
+  {
+    "name": "Lucky 7s Doubler",
+    "price": 2.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1721",
+    "tiers": [
+      {
+        "prize": 17777,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 777,
+        "remaining": 12,
+        "total": 12
+      },
+      {
+        "prize": 577,
+        "remaining": 38,
+        "total": 38
+      },
+      {
+        "prize": 177,
+        "remaining": 157,
+        "total": 157
+      },
+      {
+        "prize": 77,
+        "remaining": 852,
+        "total": 852
+      },
+      {
+        "prize": 50,
+        "remaining": 3299,
+        "total": 3299
+      },
+      {
+        "prize": 27,
+        "remaining": 4518,
+        "total": 4518
+      },
+      {
+        "prize": 17,
+        "remaining": 7490,
+        "total": 7490
+      },
+      {
+        "prize": 14,
+        "remaining": 7486,
+        "total": 7486
+      },
+      {
+        "prize": 7,
+        "remaining": 14976,
+        "total": 14976
+      },
+      {
+        "prize": 5,
+        "remaining": 22462,
+        "total": 22462
+      },
+      {
+        "prize": 4,
+        "remaining": 74880,
+        "total": 74880
+      },
+      {
+        "prize": 2,
+        "remaining": 119810,
+        "total": 119810
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/1G5SqN2GbhPQcxp9a8pzw5/30a58ab00f9c527e3b832fe8587a952d/NH-1721_LUCKY_7S_DOUBLER_FINAL.jpg"
+  },
+  {
+    "name": "Lucky 7s Tripler",
+    "price": 5.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1720",
+    "tiers": [
+      {
+        "prize": 77777,
+        "remaining": 4,
+        "total": 4
+      },
+      {
+        "prize": 7777,
+        "remaining": 8,
+        "total": 8
+      },
+      {
+        "prize": 1000,
+        "remaining": 11,
+        "total": 11
+      },
+      {
+        "prize": 777,
+        "remaining": 15,
+        "total": 15
+      },
+      {
+        "prize": 577,
+        "remaining": 84,
+        "total": 84
+      },
+      {
+        "prize": 277,
+        "remaining": 308,
+        "total": 308
+      },
+      {
+        "prize": 177,
+        "remaining": 1128,
+        "total": 1128
+      },
+      {
+        "prize": 77,
+        "remaining": 3681,
+        "total": 3681
+      },
+      {
+        "prize": 50,
+        "remaining": 6420,
+        "total": 6420
+      },
+      {
+        "prize": 27,
+        "remaining": 6397,
+        "total": 6397
+      },
+      {
+        "prize": 17,
+        "remaining": 20928,
+        "total": 20928
+      },
+      {
+        "prize": 15,
+        "remaining": 31392,
+        "total": 31392
+      },
+      {
+        "prize": 10,
+        "remaining": 31357,
+        "total": 31357
+      },
+      {
+        "prize": 7,
+        "remaining": 52320,
+        "total": 52320
+      },
+      {
+        "prize": 5,
+        "remaining": 104710,
+        "total": 104710
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/5DQaZCIgOsfY0tptfbugxH/8ac5467e9f14437f09fdfb978e18446c/NH-1720_LUCKY_7S_TRIPLER_FINAL.jpg"
   },
   {
     "name": "Gingerbread",
@@ -33,106 +253,41 @@
       },
       {
         "prize": 100,
-        "remaining": 348,
+        "remaining": 344,
         "total": 456
       },
       {
         "prize": 50,
-        "remaining": 1084,
+        "remaining": 1066,
         "total": 1408
       },
       {
         "prize": 20,
-        "remaining": 2149,
+        "remaining": 2110,
         "total": 2771
       },
       {
         "prize": 10,
-        "remaining": 9192,
+        "remaining": 9105,
         "total": 11694
       },
       {
         "prize": 5,
-        "remaining": 10667,
+        "remaining": 10569,
         "total": 13399
       },
       {
         "prize": 2,
-        "remaining": 66243,
+        "remaining": 65752,
         "total": 81920
       },
       {
         "prize": 1,
-        "remaining": 82137,
+        "remaining": 81496,
         "total": 100321
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/5g8nSACfsXLG8cSe9Fw41X/93198b797f746891b960a4fed8e66374/NH_1716_Gingerbread_FINAL_SCENE1.jpg"
-  },
-  {
-    "name": "Ugly Sweater Cash",
-    "price": 2.0,
-    "totalTickets": 0,
-    "remainingTickets": 0,
-    "gameNumber": "1715",
-    "tiers": [
-      {
-        "prize": 20000,
-        "remaining": 2,
-        "total": 4
-      },
-      {
-        "prize": 500,
-        "remaining": 25,
-        "total": 32
-      },
-      {
-        "prize": 200,
-        "remaining": 51,
-        "total": 67
-      },
-      {
-        "prize": 100,
-        "remaining": 643,
-        "total": 879
-      },
-      {
-        "prize": 50,
-        "remaining": 1770,
-        "total": 2335
-      },
-      {
-        "prize": 30,
-        "remaining": 2488,
-        "total": 3297
-      },
-      {
-        "prize": 20,
-        "remaining": 6290,
-        "total": 8291
-      },
-      {
-        "prize": 10,
-        "remaining": 7649,
-        "total": 9921
-      },
-      {
-        "prize": 5,
-        "remaining": 30810,
-        "total": 39720
-      },
-      {
-        "prize": 4,
-        "remaining": 44019,
-        "total": 56390
-      },
-      {
-        "prize": 2,
-        "remaining": 78181,
-        "total": 99414
-      }
-    ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/4LvJkJzmb1ZM6Cy7fBIKyw/9ac4c2c09aeb2f1c5388daac9c87282f/NH_1715_Ugly_Sweater_Cash_FINAL.jpg"
   },
   {
     "name": "Holiday Bucks",
@@ -158,40 +313,125 @@
       },
       {
         "prize": 500,
-        "remaining": 91,
+        "remaining": 90,
         "total": 138
       },
       {
         "prize": 100,
-        "remaining": 2234,
+        "remaining": 2210,
         "total": 3342
       },
       {
         "prize": 50,
-        "remaining": 9399,
+        "remaining": 9258,
         "total": 13834
       },
       {
         "prize": 25,
-        "remaining": 5765,
+        "remaining": 5694,
         "total": 8478
       },
       {
         "prize": 20,
-        "remaining": 15729,
+        "remaining": 15517,
         "total": 22958
       },
       {
         "prize": 10,
-        "remaining": 79577,
+        "remaining": 78650,
         "total": 114790
       },
       {
         "prize": 5,
-        "remaining": 81282,
+        "remaining": 80386,
         "total": 114790
       }
     ]
+  },
+  {
+    "name": "$50 Or $100 Series VII",
+    "price": 10.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1713",
+    "tiers": [
+      {
+        "prize": 100,
+        "remaining": 31604,
+        "total": 42193
+      },
+      {
+        "prize": 50,
+        "remaining": 59150,
+        "total": 78787
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/58TfU0mQosGMkDrZqYAHfS/3847e95abbdb5537a187f5e1b0f96c80/NH_1713_50_OR_100_SERIES_FINAL_12.jpg"
+  },
+  {
+    "name": "Ugly Sweater Cash",
+    "price": 2.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1715",
+    "tiers": [
+      {
+        "prize": 20000,
+        "remaining": 2,
+        "total": 4
+      },
+      {
+        "prize": 500,
+        "remaining": 25,
+        "total": 32
+      },
+      {
+        "prize": 200,
+        "remaining": 50,
+        "total": 67
+      },
+      {
+        "prize": 100,
+        "remaining": 634,
+        "total": 879
+      },
+      {
+        "prize": 50,
+        "remaining": 1748,
+        "total": 2335
+      },
+      {
+        "prize": 30,
+        "remaining": 2460,
+        "total": 3297
+      },
+      {
+        "prize": 20,
+        "remaining": 6238,
+        "total": 8291
+      },
+      {
+        "prize": 10,
+        "remaining": 7577,
+        "total": 9921
+      },
+      {
+        "prize": 5,
+        "remaining": 30575,
+        "total": 39720
+      },
+      {
+        "prize": 4,
+        "remaining": 43681,
+        "total": 56390
+      },
+      {
+        "prize": 2,
+        "remaining": 77635,
+        "total": 99414
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/4LvJkJzmb1ZM6Cy7fBIKyw/9ac4c2c09aeb2f1c5388daac9c87282f/NH_1715_Ugly_Sweater_Cash_FINAL.jpg"
   },
   {
     "name": "Money Puzzle*O*Rama",
@@ -222,266 +462,41 @@
       },
       {
         "prize": 200,
-        "remaining": 555,
+        "remaining": 546,
         "total": 821
       },
       {
         "prize": 100,
-        "remaining": 2256,
+        "remaining": 2243,
         "total": 3310
       },
       {
         "prize": 50,
-        "remaining": 2847,
+        "remaining": 2826,
         "total": 4149
       },
       {
         "prize": 30,
-        "remaining": 3424,
+        "remaining": 3407,
         "total": 4880
       },
       {
         "prize": 20,
-        "remaining": 21612,
+        "remaining": 21522,
         "total": 30900
       },
       {
         "prize": 10,
-        "remaining": 73420,
+        "remaining": 73064,
         "total": 102980
       },
       {
         "prize": 5,
-        "remaining": 80149,
+        "remaining": 79750,
         "total": 113340
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/3IpBhSD9SjYgTFHL4aNhVf/5a3cfaed1a3a82e53d73a4ec4a9f69ae/NH_1717_MONEY_PUZZLE_O_RAMA_FINAL.jpg"
-  },
-  {
-    "name": "Six Figures",
-    "price": 10.0,
-    "totalTickets": 0,
-    "remainingTickets": 0,
-    "gameNumber": "1706",
-    "tiers": [
-      {
-        "prize": 200000,
-        "remaining": 2,
-        "total": 4
-      },
-      {
-        "prize": 20000,
-        "remaining": 4,
-        "total": 5
-      },
-      {
-        "prize": 1000,
-        "remaining": 229,
-        "total": 348
-      },
-      {
-        "prize": 500,
-        "remaining": 568,
-        "total": 942
-      },
-      {
-        "prize": 200,
-        "remaining": 1031,
-        "total": 1646
-      },
-      {
-        "prize": 120,
-        "remaining": 1653,
-        "total": 2683
-      },
-      {
-        "prize": 100,
-        "remaining": 3965,
-        "total": 6470
-      },
-      {
-        "prize": 60,
-        "remaining": 5430,
-        "total": 8964
-      },
-      {
-        "prize": 30,
-        "remaining": 13108,
-        "total": 21326
-      },
-      {
-        "prize": 20,
-        "remaining": 41719,
-        "total": 67692
-      },
-      {
-        "prize": 15,
-        "remaining": 55827,
-        "total": 90256
-      },
-      {
-        "prize": 10,
-        "remaining": 77138,
-        "total": 124102
-      }
-    ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/A94Eh9XX9AvI5ZYaXLCCi/191c7730a3a3e77968728536029eb083/NH-1706_SIX_FIGURES_FINAL.jpg"
-  },
-  {
-    "name": "Kaboom",
-    "price": 5.0,
-    "totalTickets": 0,
-    "remainingTickets": 0,
-    "gameNumber": "1709",
-    "tiers": [
-      {
-        "prize": 100000,
-        "remaining": 2,
-        "total": 4
-      },
-      {
-        "prize": 1000,
-        "remaining": 26,
-        "total": 52
-      },
-      {
-        "prize": 500,
-        "remaining": 119,
-        "total": 223
-      },
-      {
-        "prize": 100,
-        "remaining": 1503,
-        "total": 2760
-      },
-      {
-        "prize": 50,
-        "remaining": 4322,
-        "total": 8035
-      },
-      {
-        "prize": 20,
-        "remaining": 9622,
-        "total": 17706
-      },
-      {
-        "prize": 10,
-        "remaining": 53781,
-        "total": 97383
-      },
-      {
-        "prize": 5,
-        "remaining": 49686,
-        "total": 88530
-      }
-    ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/3vr36Gc5YU9lO7tKNXZNAf/5309fac91ec99f026efb46da8b848b4e/NH-1709_KABOOM_FINAL.jpg"
-  },
-  {
-    "name": "Patriots\u00ae",
-    "price": 5.0,
-    "totalTickets": 0,
-    "remainingTickets": 0,
-    "gameNumber": "1708",
-    "tiers": [
-      {
-        "prize": 250,
-        "remaining": 783,
-        "total": 1994
-      },
-      {
-        "prize": 150,
-        "remaining": 85,
-        "total": 204
-      },
-      {
-        "prize": 100,
-        "remaining": 1152,
-        "total": 2858
-      },
-      {
-        "prize": 50,
-        "remaining": 2578,
-        "total": 6402
-      },
-      {
-        "prize": 40,
-        "remaining": 905,
-        "total": 2196
-      },
-      {
-        "prize": 25,
-        "remaining": 1141,
-        "total": 2843
-      },
-      {
-        "prize": 20,
-        "remaining": 9479,
-        "total": 23110
-      },
-      {
-        "prize": 10,
-        "remaining": 37714,
-        "total": 90088
-      },
-      {
-        "prize": 5,
-        "remaining": 42476,
-        "total": 97028
-      }
-    ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/3EqqZLPTYyWfNQXEwLyDlp/5f9643e0b27c234d3df7c8581934f702/NH_1708_Patriots_FINAL.jpg"
-  },
-  {
-    "name": "Trick or Treat",
-    "price": 1.0,
-    "totalTickets": 0,
-    "remainingTickets": 0,
-    "gameNumber": "1711",
-    "tiers": [
-      {
-        "prize": 500,
-        "remaining": 2,
-        "total": 5
-      },
-      {
-        "prize": 100,
-        "remaining": 73,
-        "total": 224
-      },
-      {
-        "prize": 50,
-        "remaining": 199,
-        "total": 543
-      },
-      {
-        "prize": 20,
-        "remaining": 602,
-        "total": 1637
-      },
-      {
-        "prize": 10,
-        "remaining": 2376,
-        "total": 5870
-      },
-      {
-        "prize": 5,
-        "remaining": 2997,
-        "total": 7542
-      },
-      {
-        "prize": 2,
-        "remaining": 17891,
-        "total": 41909
-      },
-      {
-        "prize": 1,
-        "remaining": 21445,
-        "total": 47776
-      }
-    ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/5NmTEbLdOolqmjT1wreFry/97e11a004b5b23cf69a46a1264fc8f61/NH_1711_Trick_or_Treat_FINAL_SCENE4.jpg"
   },
   {
     "name": "Win It All",
@@ -507,51 +522,276 @@
       },
       {
         "prize": 100,
-        "remaining": 507,
+        "remaining": 505,
         "total": 743
       },
       {
         "prize": 50,
-        "remaining": 1316,
+        "remaining": 1309,
         "total": 1877
       },
       {
         "prize": 40,
-        "remaining": 757,
+        "remaining": 752,
         "total": 1084
       },
       {
         "prize": 30,
-        "remaining": 1998,
+        "remaining": 1994,
         "total": 2850
       },
       {
         "prize": 20,
-        "remaining": 7907,
+        "remaining": 7882,
         "total": 11114
       },
       {
         "prize": 10,
-        "remaining": 12898,
+        "remaining": 12858,
         "total": 18530
       },
       {
         "prize": 5,
-        "remaining": 28511,
+        "remaining": 28418,
         "total": 40756
       },
       {
         "prize": 4,
-        "remaining": 31180,
+        "remaining": 31083,
         "total": 44478
       },
       {
         "prize": 2,
-        "remaining": 93492,
+        "remaining": 93223,
         "total": 131545
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/4TX0upgbWyxHCumX2KpXZT/cf8a3053fe69ae35d58021c79c4ccc3a/NH_1718_Win_It_All_FINAL.jpg"
+  },
+  {
+    "name": "Trick or Treat",
+    "price": 1.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1711",
+    "tiers": [
+      {
+        "prize": 500,
+        "remaining": 2,
+        "total": 5
+      },
+      {
+        "prize": 100,
+        "remaining": 73,
+        "total": 224
+      },
+      {
+        "prize": 50,
+        "remaining": 199,
+        "total": 543
+      },
+      {
+        "prize": 20,
+        "remaining": 597,
+        "total": 1637
+      },
+      {
+        "prize": 10,
+        "remaining": 2365,
+        "total": 5870
+      },
+      {
+        "prize": 5,
+        "remaining": 2977,
+        "total": 7542
+      },
+      {
+        "prize": 2,
+        "remaining": 17829,
+        "total": 41909
+      },
+      {
+        "prize": 1,
+        "remaining": 21362,
+        "total": 47776
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/5NmTEbLdOolqmjT1wreFry/97e11a004b5b23cf69a46a1264fc8f61/NH_1711_Trick_or_Treat_FINAL_SCENE4.jpg"
+  },
+  {
+    "name": "Six Figures",
+    "price": 10.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1706",
+    "tiers": [
+      {
+        "prize": 200000,
+        "remaining": 2,
+        "total": 4
+      },
+      {
+        "prize": 20000,
+        "remaining": 4,
+        "total": 5
+      },
+      {
+        "prize": 1000,
+        "remaining": 227,
+        "total": 348
+      },
+      {
+        "prize": 500,
+        "remaining": 565,
+        "total": 942
+      },
+      {
+        "prize": 200,
+        "remaining": 1027,
+        "total": 1646
+      },
+      {
+        "prize": 120,
+        "remaining": 1647,
+        "total": 2683
+      },
+      {
+        "prize": 100,
+        "remaining": 3946,
+        "total": 6470
+      },
+      {
+        "prize": 60,
+        "remaining": 5405,
+        "total": 8964
+      },
+      {
+        "prize": 30,
+        "remaining": 13050,
+        "total": 21326
+      },
+      {
+        "prize": 20,
+        "remaining": 41558,
+        "total": 67692
+      },
+      {
+        "prize": 15,
+        "remaining": 55613,
+        "total": 90256
+      },
+      {
+        "prize": 10,
+        "remaining": 76828,
+        "total": 124102
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/A94Eh9XX9AvI5ZYaXLCCi/191c7730a3a3e77968728536029eb083/NH-1706_SIX_FIGURES_FINAL.jpg"
+  },
+  {
+    "name": "Kaboom",
+    "price": 5.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1709",
+    "tiers": [
+      {
+        "prize": 100000,
+        "remaining": 2,
+        "total": 4
+      },
+      {
+        "prize": 1000,
+        "remaining": 26,
+        "total": 52
+      },
+      {
+        "prize": 500,
+        "remaining": 118,
+        "total": 223
+      },
+      {
+        "prize": 100,
+        "remaining": 1497,
+        "total": 2760
+      },
+      {
+        "prize": 50,
+        "remaining": 4293,
+        "total": 8035
+      },
+      {
+        "prize": 20,
+        "remaining": 9565,
+        "total": 17706
+      },
+      {
+        "prize": 10,
+        "remaining": 53490,
+        "total": 97383
+      },
+      {
+        "prize": 5,
+        "remaining": 49473,
+        "total": 88530
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/3vr36Gc5YU9lO7tKNXZNAf/5309fac91ec99f026efb46da8b848b4e/NH-1709_KABOOM_FINAL.jpg"
+  },
+  {
+    "name": "Patriots\u00ae",
+    "price": 5.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1708",
+    "tiers": [
+      {
+        "prize": 250,
+        "remaining": 777,
+        "total": 1994
+      },
+      {
+        "prize": 150,
+        "remaining": 84,
+        "total": 204
+      },
+      {
+        "prize": 100,
+        "remaining": 1136,
+        "total": 2858
+      },
+      {
+        "prize": 50,
+        "remaining": 2551,
+        "total": 6402
+      },
+      {
+        "prize": 40,
+        "remaining": 901,
+        "total": 2196
+      },
+      {
+        "prize": 25,
+        "remaining": 1137,
+        "total": 2843
+      },
+      {
+        "prize": 20,
+        "remaining": 9371,
+        "total": 23110
+      },
+      {
+        "prize": 10,
+        "remaining": 37332,
+        "total": 90088
+      },
+      {
+        "prize": 5,
+        "remaining": 42108,
+        "total": 97028
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/3EqqZLPTYyWfNQXEwLyDlp/5f9643e0b27c234d3df7c8581934f702/NH_1708_Patriots_FINAL.jpg"
   },
   {
     "name": "Gem Jam",
@@ -577,7 +817,7 @@
       },
       {
         "prize": 100,
-        "remaining": 1093,
+        "remaining": 1088,
         "total": 2150
       },
       {
@@ -587,31 +827,71 @@
       },
       {
         "prize": 50,
-        "remaining": 3591,
+        "remaining": 3574,
         "total": 7233
       },
       {
         "prize": 25,
-        "remaining": 3818,
+        "remaining": 3806,
         "total": 7549
       },
       {
         "prize": 20,
-        "remaining": 8956,
+        "remaining": 8919,
         "total": 18414
       },
       {
         "prize": 10,
-        "remaining": 50072,
+        "remaining": 49874,
         "total": 101277
       },
       {
         "prize": 5,
-        "remaining": 42332,
+        "remaining": 42199,
         "total": 82863
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/6tbFWOsZ5CKOJALqfOShHM/4053301d78fd23cc07626206a5eb66b6/NH-1703_GEM_JAM_FINAL.jpg"
+  },
+  {
+    "name": "Fishing For $100s",
+    "price": 2.0,
+    "totalTickets": 0,
+    "remainingTickets": 0,
+    "gameNumber": "1705",
+    "tiers": [
+      {
+        "prize": 100,
+        "remaining": 2676,
+        "total": 4794
+      },
+      {
+        "prize": 20,
+        "remaining": 2437,
+        "total": 4386
+      },
+      {
+        "prize": 10,
+        "remaining": 3313,
+        "total": 5899
+      },
+      {
+        "prize": 5,
+        "remaining": 9930,
+        "total": 17610
+      },
+      {
+        "prize": 4,
+        "remaining": 29116,
+        "total": 51352
+      },
+      {
+        "prize": 2,
+        "remaining": 67875,
+        "total": 117576
+      }
+    ],
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/46MyKZ6V6gq46sMds2zM9W/00b623c631ca25b38c4c906cf535ad0d/NH-1705_FISHING_FOR__100S_FINAL.jpg"
   },
   {
     "name": "Money Madness Extra Play",
@@ -627,7 +907,7 @@
       },
       {
         "prize": 10000,
-        "remaining": 8,
+        "remaining": 7,
         "total": 12
       },
       {
@@ -637,86 +917,46 @@
       },
       {
         "prize": 500,
-        "remaining": 479,
+        "remaining": 477,
         "total": 882
       },
       {
         "prize": 200,
-        "remaining": 1569,
+        "remaining": 1564,
         "total": 2937
       },
       {
         "prize": 100,
-        "remaining": 5397,
+        "remaining": 5386,
         "total": 9860
       },
       {
         "prize": 50,
-        "remaining": 6664,
+        "remaining": 6635,
         "total": 12228
       },
       {
         "prize": 25,
-        "remaining": 7930,
+        "remaining": 7909,
         "total": 14330
       },
       {
         "prize": 20,
-        "remaining": 46962,
+        "remaining": 46802,
         "total": 84875
       },
       {
         "prize": 15,
-        "remaining": 38023,
+        "remaining": 37904,
         "total": 67972
       },
       {
         "prize": 10,
-        "remaining": 76149,
+        "remaining": 75908,
         "total": 135740
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/6BSxm2Xv67SLKFuRqXtNC1/0b43c24e19547141a2a8c066984ab31c/NH_1702_MONEY_MADNESS_EXTRA_PLAY_FINAL.jpg"
-  },
-  {
-    "name": "Fishing For $100s",
-    "price": 2.0,
-    "totalTickets": 0,
-    "remainingTickets": 0,
-    "gameNumber": "1705",
-    "tiers": [
-      {
-        "prize": 100,
-        "remaining": 2685,
-        "total": 4794
-      },
-      {
-        "prize": 20,
-        "remaining": 2447,
-        "total": 4386
-      },
-      {
-        "prize": 10,
-        "remaining": 3323,
-        "total": 5899
-      },
-      {
-        "prize": 5,
-        "remaining": 9952,
-        "total": 17610
-      },
-      {
-        "prize": 4,
-        "remaining": 29192,
-        "total": 51352
-      },
-      {
-        "prize": 2,
-        "remaining": 68063,
-        "total": 117576
-      }
-    ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/46MyKZ6V6gq46sMds2zM9W/00b623c631ca25b38c4c906cf535ad0d/NH-1705_FISHING_FOR__100S_FINAL.jpg"
   },
   {
     "name": "Franklin's Fortunes",
@@ -747,37 +987,37 @@
       },
       {
         "prize": 200,
-        "remaining": 620,
+        "remaining": 617,
         "total": 1317
       },
       {
         "prize": 100,
-        "remaining": 7390,
+        "remaining": 7373,
         "total": 15503
       },
       {
         "prize": 50,
-        "remaining": 4856,
+        "remaining": 4847,
         "total": 10171
       },
       {
         "prize": 25,
-        "remaining": 6239,
+        "remaining": 6225,
         "total": 12583
       },
       {
         "prize": 20,
-        "remaining": 43936,
+        "remaining": 43834,
         "total": 90070
       },
       {
         "prize": 15,
-        "remaining": 33580,
+        "remaining": 33476,
         "total": 67551
       },
       {
         "prize": 10,
-        "remaining": 56063,
+        "remaining": 55890,
         "total": 112581
       }
     ],
@@ -807,47 +1047,47 @@
       },
       {
         "prize": 60,
-        "remaining": 384,
+        "remaining": 380,
         "total": 952
       },
       {
         "prize": 30,
-        "remaining": 553,
+        "remaining": 550,
         "total": 1392
       },
       {
         "prize": 20,
-        "remaining": 482,
+        "remaining": 478,
         "total": 1243
       },
       {
         "prize": 18,
-        "remaining": 1021,
+        "remaining": 1013,
         "total": 2526
       },
       {
         "prize": 9,
-        "remaining": 2758,
+        "remaining": 2742,
         "total": 6590
       },
       {
         "prize": 6,
-        "remaining": 2831,
+        "remaining": 2812,
         "total": 6590
       },
       {
         "prize": 3,
-        "remaining": 17323,
+        "remaining": 17240,
         "total": 39540
       },
       {
         "prize": 2,
-        "remaining": 20737,
+        "remaining": 20638,
         "total": 46130
       },
       {
         "prize": 1,
-        "remaining": 48726,
+        "remaining": 48480,
         "total": 105440
       }
     ],
@@ -882,7 +1122,7 @@
       },
       {
         "prize": 100,
-        "remaining": 755,
+        "remaining": 754,
         "total": 2046
       },
       {
@@ -892,91 +1132,106 @@
       },
       {
         "prize": 50,
-        "remaining": 1110,
+        "remaining": 1108,
         "total": 2846
       },
       {
         "prize": 40,
-        "remaining": 1518,
+        "remaining": 1506,
         "total": 4046
       },
       {
         "prize": 25,
-        "remaining": 1429,
+        "remaining": 1426,
         "total": 3602
       },
       {
         "prize": 20,
-        "remaining": 8302,
+        "remaining": 8273,
         "total": 21453
       },
       {
         "prize": 10,
-        "remaining": 39358,
+        "remaining": 39191,
         "total": 94602
       },
       {
         "prize": 5,
-        "remaining": 39830,
+        "remaining": 39693,
         "total": 91032
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/75wBnWZdMof1lHiit1mYch/601da78d58726f0aa874f62c4a23c6c5/NH_1700_FAB_4_FINAL.jpg"
   },
   {
-    "name": "Joker's Wild",
-    "price": 5.0,
+    "name": "Stroke of Luck",
+    "price": 10.0,
     "totalTickets": 0,
     "remainingTickets": 0,
-    "gameNumber": "1697",
+    "gameNumber": "1696",
     "tiers": [
       {
-        "prize": 100000,
-        "remaining": 0,
+        "prize": 200000,
+        "remaining": 3,
         "total": 4
+      },
+      {
+        "prize": 10000,
+        "remaining": 3,
+        "total": 8
       },
       {
         "prize": 1000,
-        "remaining": 2,
-        "total": 4
+        "remaining": 96,
+        "total": 195
       },
       {
         "prize": 500,
-        "remaining": 25,
-        "total": 112
+        "remaining": 575,
+        "total": 1220
+      },
+      {
+        "prize": 200,
+        "remaining": 662,
+        "total": 1364
+      },
+      {
+        "prize": 150,
+        "remaining": 1779,
+        "total": 3727
       },
       {
         "prize": 100,
-        "remaining": 486,
-        "total": 2700
+        "remaining": 3852,
+        "total": 8052
       },
       {
         "prize": 50,
-        "remaining": 1250,
-        "total": 6800
+        "remaining": 5477,
+        "total": 11359
       },
       {
-        "prize": 30,
-        "remaining": 1218,
-        "total": 6409
+        "prize": 25,
+        "remaining": 6217,
+        "total": 12629
       },
       {
         "prize": 20,
-        "remaining": 3524,
-        "total": 18232
+        "remaining": 41227,
+        "total": 84836
+      },
+      {
+        "prize": 15,
+        "remaining": 33790,
+        "total": 67863
       },
       {
         "prize": 10,
-        "remaining": 20599,
-        "total": 100606
-      },
-      {
-        "prize": 5,
-        "remaining": 20806,
-        "total": 91380
+        "remaining": 62085,
+        "total": 124401
       }
     ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/SZQrUK6Tyjp8FiC6N9luN/7ff68451c9df4c733230832529132e6a/NH_1697_Joker-s_Wild_FINAL.jpg"
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/6n9sAscmP23ONtWXz9rBFg/c8c595f363457956668eaab02170fff8/NH_1696_Stroke_of_Luck_FINAL.jpg"
   },
   {
     "name": "Double Match Doubler",
@@ -1007,111 +1262,96 @@
       },
       {
         "prize": 50,
-        "remaining": 700,
+        "remaining": 696,
         "total": 2274
       },
       {
         "prize": 30,
-        "remaining": 864,
+        "remaining": 861,
         "total": 2692
       },
       {
         "prize": 20,
-        "remaining": 2229,
+        "remaining": 2218,
         "total": 7129
       },
       {
         "prize": 10,
-        "remaining": 4446,
+        "remaining": 4428,
         "total": 11437
       },
       {
         "prize": 5,
-        "remaining": 7791,
+        "remaining": 7740,
         "total": 22840
       },
       {
         "prize": 4,
-        "remaining": 17663,
+        "remaining": 17590,
         "total": 51388
       },
       {
         "prize": 2,
-        "remaining": 38805,
+        "remaining": 38681,
         "total": 94219
       }
     ],
     "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/1t7FtZ0C1VKIs5oOiV07te/0c7ae60185a54c194ff9ab1601951f82/NH-1698_DOUBLE_MATCH_DOUBLER_FINAL.jpg"
   },
   {
-    "name": "Stroke of Luck",
-    "price": 10.0,
+    "name": "Joker's Wild",
+    "price": 5.0,
     "totalTickets": 0,
     "remainingTickets": 0,
-    "gameNumber": "1696",
+    "gameNumber": "1697",
     "tiers": [
       {
-        "prize": 200000,
-        "remaining": 3,
+        "prize": 100000,
+        "remaining": 0,
         "total": 4
       },
       {
-        "prize": 10000,
-        "remaining": 3,
-        "total": 8
-      },
-      {
         "prize": 1000,
-        "remaining": 97,
-        "total": 195
+        "remaining": 2,
+        "total": 4
       },
       {
         "prize": 500,
-        "remaining": 576,
-        "total": 1220
-      },
-      {
-        "prize": 200,
-        "remaining": 662,
-        "total": 1364
-      },
-      {
-        "prize": 150,
-        "remaining": 1788,
-        "total": 3727
+        "remaining": 25,
+        "total": 112
       },
       {
         "prize": 100,
-        "remaining": 3866,
-        "total": 8052
+        "remaining": 484,
+        "total": 2700
       },
       {
         "prize": 50,
-        "remaining": 5482,
-        "total": 11359
+        "remaining": 1247,
+        "total": 6800
       },
       {
-        "prize": 25,
-        "remaining": 6240,
-        "total": 12629
+        "prize": 30,
+        "remaining": 1215,
+        "total": 6409
       },
       {
         "prize": 20,
-        "remaining": 41352,
-        "total": 84836
-      },
-      {
-        "prize": 15,
-        "remaining": 33884,
-        "total": 67863
+        "remaining": 3518,
+        "total": 18232
       },
       {
         "prize": 10,
-        "remaining": 62263,
-        "total": 124401
+        "remaining": 20524,
+        "total": 100606
+      },
+      {
+        "prize": 5,
+        "remaining": 20753,
+        "total": 91380
       }
     ],
-    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/6n9sAscmP23ONtWXz9rBFg/c8c595f363457956668eaab02170fff8/NH_1696_Stroke_of_Luck_FINAL.jpg"
+    "imageUrl": "https://images.ctfassets.net/1h4s33nxm7rw/SZQrUK6Tyjp8FiC6N9luN/7ff68451c9df4c733230832529132e6a/NH_1697_Joker-s_Wild_FINAL.jpg"
   },
   {
     "name": "$3,000,000 Cash Spectacular",
@@ -1137,37 +1377,37 @@
       },
       {
         "prize": 1000,
-        "remaining": 193,
+        "remaining": 191,
         "total": 502
       },
       {
         "prize": 500,
-        "remaining": 2284,
+        "remaining": 2271,
         "total": 6349
       },
       {
         "prize": 200,
-        "remaining": 4572,
+        "remaining": 4547,
         "total": 12606
       },
       {
         "prize": 100,
-        "remaining": 18184,
+        "remaining": 18105,
         "total": 49814
       },
       {
         "prize": 50,
-        "remaining": 36890,
+        "remaining": 36729,
         "total": 99628
       },
       {
         "prize": 40,
-        "remaining": 36835,
+        "remaining": 36658,
         "total": 99628
       },
       {
         "prize": 30,
-        "remaining": 94190,
+        "remaining": 93796,
         "total": 249070
       }
     ]
@@ -1196,7 +1436,7 @@
       },
       {
         "prize": 500,
-        "remaining": 229,
+        "remaining": 227,
         "total": 646
       },
       {
@@ -1206,37 +1446,37 @@
       },
       {
         "prize": 250,
-        "remaining": 299,
+        "remaining": 298,
         "total": 825
       },
       {
         "prize": 100,
-        "remaining": 4715,
+        "remaining": 4701,
         "total": 13104
       },
       {
         "prize": 50,
-        "remaining": 4841,
+        "remaining": 4826,
         "total": 13227
       },
       {
         "prize": 25,
-        "remaining": 4328,
+        "remaining": 4315,
         "total": 12166
       },
       {
         "prize": 20,
-        "remaining": 22527,
+        "remaining": 22449,
         "total": 59467
       },
       {
         "prize": 15,
-        "remaining": 31597,
+        "remaining": 31484,
         "total": 86551
       },
       {
         "prize": 10,
-        "remaining": 47597,
+        "remaining": 47439,
         "total": 129712
       }
     ],
@@ -1266,32 +1506,32 @@
       },
       {
         "prize": 100,
-        "remaining": 2121,
+        "remaining": 2117,
         "total": 4427
       },
       {
         "prize": 50,
-        "remaining": 7793,
+        "remaining": 7774,
         "total": 16394
       },
       {
         "prize": 25,
-        "remaining": 7649,
+        "remaining": 7631,
         "total": 16031
       },
       {
         "prize": 20,
-        "remaining": 17392,
+        "remaining": 17351,
         "total": 36118
       },
       {
         "prize": 10,
-        "remaining": 91406,
+        "remaining": 91208,
         "total": 187804
       },
       {
         "prize": 5,
-        "remaining": 91331,
+        "remaining": 91099,
         "total": 184221
       }
     ],
@@ -1326,7 +1566,7 @@
       },
       {
         "prize": 100,
-        "remaining": 174,
+        "remaining": 173,
         "total": 506
       },
       {
@@ -1336,32 +1576,32 @@
       },
       {
         "prize": 50,
-        "remaining": 633,
+        "remaining": 629,
         "total": 1793
       },
       {
         "prize": 30,
-        "remaining": 1221,
+        "remaining": 1213,
         "total": 3367
       },
       {
         "prize": 20,
-        "remaining": 4623,
+        "remaining": 4606,
         "total": 12942
       },
       {
         "prize": 10,
-        "remaining": 14180,
+        "remaining": 14121,
         "total": 38798
       },
       {
         "prize": 5,
-        "remaining": 33037,
+        "remaining": 32890,
         "total": 87944
       },
       {
         "prize": 3,
-        "remaining": 43721,
+        "remaining": 43547,
         "total": 113828
       }
     ],
@@ -1411,7 +1651,7 @@
       },
       {
         "prize": 50,
-        "remaining": 1262,
+        "remaining": 1261,
         "total": 6530
       },
       {
@@ -1421,12 +1661,12 @@
       },
       {
         "prize": 25,
-        "remaining": 3164,
+        "remaining": 3162,
         "total": 16706
       },
       {
         "prize": 20,
-        "remaining": 2030,
+        "remaining": 2029,
         "total": 10448
       },
       {
@@ -1436,12 +1676,12 @@
       },
       {
         "prize": 10,
-        "remaining": 19457,
+        "remaining": 19450,
         "total": 83577
       },
       {
         "prize": 5,
-        "remaining": 32079,
+        "remaining": 32070,
         "total": 119137
       }
     ]
@@ -1465,7 +1705,7 @@
       },
       {
         "prize": 200,
-        "remaining": 94,
+        "remaining": 93,
         "total": 247
       },
       {
@@ -1475,32 +1715,32 @@
       },
       {
         "prize": 50,
-        "remaining": 768,
+        "remaining": 767,
         "total": 2741
       },
       {
         "prize": 20,
-        "remaining": 3338,
+        "remaining": 3334,
         "total": 11235
       },
       {
         "prize": 10,
-        "remaining": 2252,
+        "remaining": 2250,
         "total": 7495
       },
       {
         "prize": 5,
-        "remaining": 9164,
+        "remaining": 9150,
         "total": 30010
       },
       {
         "prize": 4,
-        "remaining": 28301,
+        "remaining": 28266,
         "total": 89940
       },
       {
         "prize": 2,
-        "remaining": 36451,
+        "remaining": 36397,
         "total": 112425
       }
     ],
@@ -1550,17 +1790,17 @@
       },
       {
         "prize": 20,
-        "remaining": 2684,
+        "remaining": 2680,
         "total": 20057
       },
       {
         "prize": 10,
-        "remaining": 13845,
+        "remaining": 13833,
         "total": 96628
       },
       {
         "prize": 5,
-        "remaining": 16038,
+        "remaining": 16026,
         "total": 100313
       }
     ],
@@ -1575,32 +1815,32 @@
     "tiers": [
       {
         "prize": 25,
-        "remaining": 4157,
+        "remaining": 4147,
         "total": 8882
       },
       {
         "prize": 10,
-        "remaining": 3163,
+        "remaining": 3157,
         "total": 6720
       },
       {
         "prize": 5,
-        "remaining": 3250,
+        "remaining": 3246,
         "total": 6720
       },
       {
         "prize": 4,
-        "remaining": 7343,
+        "remaining": 7322,
         "total": 15120
       },
       {
         "prize": 2,
-        "remaining": 33484,
+        "remaining": 33432,
         "total": 67182
       },
       {
         "prize": 1,
-        "remaining": 55037,
+        "remaining": 54955,
         "total": 107556
       }
     ],
@@ -1620,72 +1860,72 @@
       },
       {
         "prize": 1000,
-        "remaining": 17,
+        "remaining": 16,
         "total": 47
       },
       {
         "prize": 200,
-        "remaining": 45,
+        "remaining": 44,
         "total": 160
       },
       {
         "prize": 100,
-        "remaining": 442,
+        "remaining": 439,
         "total": 1449
       },
       {
         "prize": 80,
-        "remaining": 231,
+        "remaining": 229,
         "total": 726
       },
       {
         "prize": 60,
-        "remaining": 362,
+        "remaining": 358,
         "total": 1158
       },
       {
         "prize": 50,
-        "remaining": 366,
+        "remaining": 365,
         "total": 1160
       },
       {
         "prize": 45,
-        "remaining": 364,
+        "remaining": 363,
         "total": 1167
       },
       {
         "prize": 24,
-        "remaining": 470,
+        "remaining": 466,
         "total": 1493
       },
       {
         "prize": 20,
-        "remaining": 10302,
+        "remaining": 10246,
         "total": 33236
       },
       {
         "prize": 18,
-        "remaining": 1276,
+        "remaining": 1268,
         "total": 4117
       },
       {
         "prize": 12,
-        "remaining": 5581,
+        "remaining": 5545,
         "total": 16629
       },
       {
         "prize": 9,
-        "remaining": 5289,
+        "remaining": 5268,
         "total": 16673
       },
       {
         "prize": 6,
-        "remaining": 83165,
+        "remaining": 82741,
         "total": 241667
       },
       {
         "prize": 3,
-        "remaining": 82596,
+        "remaining": 82214,
         "total": 228858
       }
     ],
@@ -1720,7 +1960,7 @@
       },
       {
         "prize": 500,
-        "remaining": 887,
+        "remaining": 885,
         "total": 1862
       },
       {
@@ -1730,27 +1970,27 @@
       },
       {
         "prize": 200,
-        "remaining": 2052,
+        "remaining": 2046,
         "total": 4202
       },
       {
         "prize": 100,
-        "remaining": 15869,
+        "remaining": 15839,
         "total": 32860
       },
       {
         "prize": 50,
-        "remaining": 16061,
+        "remaining": 16018,
         "total": 33042
       },
       {
         "prize": 30,
-        "remaining": 37391,
+        "remaining": 37301,
         "total": 75265
       },
       {
         "prize": 20,
-        "remaining": 102846,
+        "remaining": 102634,
         "total": 206646
       }
     ]
@@ -1789,32 +2029,32 @@
       },
       {
         "prize": 100,
-        "remaining": 818,
+        "remaining": 815,
         "total": 3454
       },
       {
         "prize": 50,
-        "remaining": 2970,
+        "remaining": 2961,
         "total": 13076
       },
       {
         "prize": 25,
-        "remaining": 1763,
+        "remaining": 1757,
         "total": 7589
       },
       {
         "prize": 20,
-        "remaining": 9511,
+        "remaining": 9479,
         "total": 39228
       },
       {
         "prize": 10,
-        "remaining": 25215,
+        "remaining": 25136,
         "total": 98012
       },
       {
         "prize": 5,
-        "remaining": 38906,
+        "remaining": 38809,
         "total": 143952
       }
     ],
@@ -1834,37 +2074,37 @@
       },
       {
         "prize": 100,
-        "remaining": 87,
+        "remaining": 86,
         "total": 309
       },
       {
         "prize": 50,
-        "remaining": 412,
+        "remaining": 411,
         "total": 1641
       },
       {
         "prize": 20,
-        "remaining": 847,
+        "remaining": 845,
         "total": 2943
       },
       {
         "prize": 10,
-        "remaining": 3007,
+        "remaining": 2997,
         "total": 10055
       },
       {
         "prize": 5,
-        "remaining": 4977,
+        "remaining": 4964,
         "total": 16665
       },
       {
         "prize": 2,
-        "remaining": 25734,
+        "remaining": 25662,
         "total": 80050
       },
       {
         "prize": 1,
-        "remaining": 35304,
+        "remaining": 35216,
         "total": 103585
       }
     ],
@@ -1889,7 +2129,7 @@
       },
       {
         "prize": 1000,
-        "remaining": 113,
+        "remaining": 111,
         "total": 316
       },
       {
@@ -1899,42 +2139,42 @@
       },
       {
         "prize": 400,
-        "remaining": 259,
+        "remaining": 258,
         "total": 751
       },
       {
         "prize": 250,
-        "remaining": 427,
+        "remaining": 426,
         "total": 1267
       },
       {
         "prize": 100,
-        "remaining": 4404,
+        "remaining": 4391,
         "total": 13185
       },
       {
         "prize": 50,
-        "remaining": 5319,
+        "remaining": 5307,
         "total": 15674
       },
       {
         "prize": 25,
-        "remaining": 3707,
+        "remaining": 3698,
         "total": 10572
       },
       {
         "prize": 20,
-        "remaining": 21897,
+        "remaining": 21842,
         "total": 62230
       },
       {
         "prize": 15,
-        "remaining": 32552,
+        "remaining": 32475,
         "total": 90412
       },
       {
         "prize": 10,
-        "remaining": 45100,
+        "remaining": 44990,
         "total": 124496
       }
     ],
@@ -1974,32 +2214,32 @@
       },
       {
         "prize": 25,
-        "remaining": 1070,
+        "remaining": 1066,
         "total": 3743
       },
       {
         "prize": 20,
-        "remaining": 1616,
+        "remaining": 1610,
         "total": 5833
       },
       {
         "prize": 10,
-        "remaining": 3115,
+        "remaining": 3107,
         "total": 10177
       },
       {
         "prize": 5,
-        "remaining": 5240,
+        "remaining": 5220,
         "total": 17496
       },
       {
         "prize": 4,
-        "remaining": 22590,
+        "remaining": 22541,
         "total": 70104
       },
       {
         "prize": 2,
-        "remaining": 27509,
+        "remaining": 27431,
         "total": 85982
       }
     ],
@@ -2039,7 +2279,7 @@
       },
       {
         "prize": 300,
-        "remaining": 2,
+        "remaining": 1,
         "total": 14
       },
       {
@@ -2074,37 +2314,37 @@
       },
       {
         "prize": 50,
-        "remaining": 512,
+        "remaining": 508,
         "total": 1682
       },
       {
         "prize": 30,
-        "remaining": 1236,
+        "remaining": 1228,
         "total": 4932
       },
       {
         "prize": 25,
-        "remaining": 2266,
+        "remaining": 2254,
         "total": 7825
       },
       {
         "prize": 15,
-        "remaining": 3175,
+        "remaining": 3155,
         "total": 13060
       },
       {
         "prize": 10,
-        "remaining": 8987,
+        "remaining": 8939,
         "total": 31264
       },
       {
         "prize": 5,
-        "remaining": 21400,
+        "remaining": 21281,
         "total": 73040
       },
       {
         "prize": 3,
-        "remaining": 35542,
+        "remaining": 35394,
         "total": 120442
       }
     ]
@@ -2118,37 +2358,37 @@
     "tiers": [
       {
         "prize": 1000,
-        "remaining": 669,
+        "remaining": 662,
         "total": 2315
       },
       {
         "prize": 500,
-        "remaining": 139,
+        "remaining": 136,
         "total": 539
       },
       {
         "prize": 200,
-        "remaining": 846,
+        "remaining": 837,
         "total": 3256
       },
       {
         "prize": 100,
-        "remaining": 3921,
+        "remaining": 3885,
         "total": 14667
       },
       {
         "prize": 40,
-        "remaining": 5641,
+        "remaining": 5572,
         "total": 20933
       },
       {
         "prize": 30,
-        "remaining": 18218,
+        "remaining": 18034,
         "total": 63050
       },
       {
         "prize": 20,
-        "remaining": 27576,
+        "remaining": 27327,
         "total": 94537
       }
     ],
@@ -2178,22 +2418,22 @@
       },
       {
         "prize": 30,
-        "remaining": 601,
+        "remaining": 597,
         "total": 14182
       },
       {
         "prize": 20,
-        "remaining": 780,
+        "remaining": 777,
         "total": 15716
       },
       {
         "prize": 15,
-        "remaining": 3496,
+        "remaining": 3488,
         "total": 63075
       },
       {
         "prize": 10,
-        "remaining": 4013,
+        "remaining": 4002,
         "total": 69240
       }
     ]
@@ -2207,7 +2447,7 @@
     "tiers": [
       {
         "prize": 50,
-        "remaining": 548,
+        "remaining": 543,
         "total": 3306
       },
       {
@@ -2217,22 +2457,22 @@
       },
       {
         "prize": 10,
-        "remaining": 861,
+        "remaining": 859,
         "total": 4278
       },
       {
         "prize": 5,
-        "remaining": 4176,
+        "remaining": 4160,
         "total": 17186
       },
       {
         "prize": 2,
-        "remaining": 15170,
+        "remaining": 15134,
         "total": 54349
       },
       {
         "prize": 1,
-        "remaining": 30391,
+        "remaining": 30330,
         "total": 100072
       }
     ]
@@ -2271,32 +2511,32 @@
       },
       {
         "prize": 30,
-        "remaining": 512,
+        "remaining": 510,
         "total": 2816
       },
       {
         "prize": 20,
-        "remaining": 1314,
+        "remaining": 1309,
         "total": 7059
       },
       {
         "prize": 10,
-        "remaining": 1833,
+        "remaining": 1830,
         "total": 8484
       },
       {
         "prize": 5,
-        "remaining": 7861,
+        "remaining": 7849,
         "total": 33930
       },
       {
         "prize": 4,
-        "remaining": 11644,
+        "remaining": 11626,
         "total": 48109
       },
       {
         "prize": 2,
-        "remaining": 22269,
+        "remaining": 22208,
         "total": 84765
       }
     ],
@@ -2331,47 +2571,47 @@
       },
       {
         "prize": 5000,
-        "remaining": 55,
+        "remaining": 54,
         "total": 96
       },
       {
         "prize": 1000,
-        "remaining": 707,
+        "remaining": 705,
         "total": 1200
       },
       {
         "prize": 500,
-        "remaining": 7620,
+        "remaining": 7608,
         "total": 13405
       },
       {
         "prize": 200,
-        "remaining": 7728,
+        "remaining": 7714,
         "total": 13656
       },
       {
         "prize": 150,
-        "remaining": 6726,
+        "remaining": 6715,
         "total": 11895
       },
       {
         "prize": 100,
-        "remaining": 86021,
+        "remaining": 85890,
         "total": 152175
       },
       {
         "prize": 50,
-        "remaining": 110598,
+        "remaining": 110426,
         "total": 195268
       },
       {
         "prize": 30,
-        "remaining": 142598,
+        "remaining": 142373,
         "total": 250804
       },
       {
         "prize": 25,
-        "remaining": 253742,
+        "remaining": 253331,
         "total": 446095
       }
     ],
@@ -2421,17 +2661,17 @@
       },
       {
         "prize": 25,
-        "remaining": 1570,
+        "remaining": 1568,
         "total": 26058
       },
       {
         "prize": 10,
-        "remaining": 5860,
+        "remaining": 5854,
         "total": 96220
       },
       {
         "prize": 5,
-        "remaining": 8899,
+        "remaining": 8889,
         "total": 114574
       }
     ],
@@ -2456,42 +2696,42 @@
       },
       {
         "prize": 50,
-        "remaining": 1048,
+        "remaining": 1047,
         "total": 2121
       },
       {
         "prize": 20,
-        "remaining": 1486,
+        "remaining": 1485,
         "total": 2915
       },
       {
         "prize": 15,
-        "remaining": 1021,
+        "remaining": 1018,
         "total": 1983
       },
       {
         "prize": 10,
-        "remaining": 5040,
+        "remaining": 5035,
         "total": 9668
       },
       {
         "prize": 5,
-        "remaining": 20541,
+        "remaining": 20522,
         "total": 38654
       },
       {
         "prize": 3,
-        "remaining": 7786,
+        "remaining": 7780,
         "total": 14515
       },
       {
         "prize": 2,
-        "remaining": 47440,
+        "remaining": 47397,
         "total": 87056
       },
       {
         "prize": 1,
-        "remaining": 83500,
+        "remaining": 83414,
         "total": 149817
       }
     ],
@@ -2531,27 +2771,27 @@
       },
       {
         "prize": 20,
-        "remaining": 2727,
+        "remaining": 2720,
         "total": 12568
       },
       {
         "prize": 10,
-        "remaining": 1153,
+        "remaining": 1150,
         "total": 5003
       },
       {
         "prize": 5,
-        "remaining": 5188,
+        "remaining": 5177,
         "total": 20096
       },
       {
         "prize": 4,
-        "remaining": 15452,
+        "remaining": 15414,
         "total": 60139
       },
       {
         "prize": 2,
-        "remaining": 21178,
+        "remaining": 21140,
         "total": 75367
       }
     ]
@@ -2585,7 +2825,7 @@
       },
       {
         "prize": 200,
-        "remaining": 76,
+        "remaining": 75,
         "total": 1945
       },
       {
@@ -2595,7 +2835,7 @@
       },
       {
         "prize": 40,
-        "remaining": 1238,
+        "remaining": 1237,
         "total": 30077
       },
       {
@@ -2605,12 +2845,12 @@
       },
       {
         "prize": 15,
-        "remaining": 4283,
+        "remaining": 4281,
         "total": 80038
       },
       {
         "prize": 10,
-        "remaining": 7083,
+        "remaining": 7078,
         "total": 120323
       }
     ]
@@ -2644,12 +2884,12 @@
       },
       {
         "prize": 4,
-        "remaining": 3503,
+        "remaining": 3502,
         "total": 28823
       },
       {
         "prize": 2,
-        "remaining": 9373,
+        "remaining": 9367,
         "total": 65634
       }
     ],
@@ -2679,37 +2919,37 @@
       },
       {
         "prize": 200,
-        "remaining": 118,
+        "remaining": 115,
         "total": 330
       },
       {
         "prize": 100,
-        "remaining": 1755,
+        "remaining": 1751,
         "total": 4739
       },
       {
         "prize": 50,
-        "remaining": 5331,
+        "remaining": 5327,
         "total": 14406
       },
       {
         "prize": 25,
-        "remaining": 3937,
+        "remaining": 3935,
         "total": 10442
       },
       {
         "prize": 20,
-        "remaining": 8650,
+        "remaining": 8643,
         "total": 22900
       },
       {
         "prize": 10,
-        "remaining": 45540,
+        "remaining": 45495,
         "total": 117779
       },
       {
         "prize": 5,
-        "remaining": 59577,
+        "remaining": 59526,
         "total": 143902
       }
     ]
@@ -2738,7 +2978,7 @@
       },
       {
         "prize": 500,
-        "remaining": 225,
+        "remaining": 224,
         "total": 753
       },
       {
@@ -2748,32 +2988,32 @@
       },
       {
         "prize": 100,
-        "remaining": 3874,
+        "remaining": 3864,
         "total": 13547
       },
       {
         "prize": 50,
-        "remaining": 4334,
+        "remaining": 4328,
         "total": 15297
       },
       {
         "prize": 30,
-        "remaining": 10496,
+        "remaining": 10478,
         "total": 35270
       },
       {
         "prize": 20,
-        "remaining": 9259,
+        "remaining": 9247,
         "total": 30704
       },
       {
         "prize": 15,
-        "remaining": 37132,
+        "remaining": 37066,
         "total": 122729
       },
       {
         "prize": 10,
-        "remaining": 41221,
+        "remaining": 41135,
         "total": 134946
       }
     ]
@@ -2797,32 +3037,32 @@
       },
       {
         "prize": 100,
-        "remaining": 612,
+        "remaining": 611,
         "total": 1405
       },
       {
         "prize": 50,
-        "remaining": 1094,
+        "remaining": 1092,
         "total": 2557
       },
       {
         "prize": 20,
-        "remaining": 5349,
+        "remaining": 5347,
         "total": 12179
       },
       {
         "prize": 10,
-        "remaining": 5474,
+        "remaining": 5467,
         "total": 12176
       },
       {
         "prize": 5,
-        "remaining": 52078,
+        "remaining": 52046,
         "total": 113623
       },
       {
         "prize": 2,
-        "remaining": 60740,
+        "remaining": 60698,
         "total": 129872
       }
     ]
@@ -2856,7 +3096,7 @@
       },
       {
         "prize": 1000,
-        "remaining": 292,
+        "remaining": 289,
         "total": 760
       },
       {
@@ -2871,27 +3111,27 @@
       },
       {
         "prize": 200,
-        "remaining": 3293,
+        "remaining": 3282,
         "total": 9011
       },
       {
         "prize": 100,
-        "remaining": 17174,
+        "remaining": 17142,
         "total": 46485
       },
       {
         "prize": 50,
-        "remaining": 22788,
+        "remaining": 22750,
         "total": 62532
       },
       {
         "prize": 30,
-        "remaining": 71974,
+        "remaining": 71806,
         "total": 194528
       },
       {
         "prize": 20,
-        "remaining": 108115,
+        "remaining": 107898,
         "total": 291642
       }
     ],
@@ -2926,7 +3166,7 @@
       },
       {
         "prize": 240,
-        "remaining": 1116,
+        "remaining": 1115,
         "total": 7510
       },
       {
@@ -2941,22 +3181,22 @@
       },
       {
         "prize": 25,
-        "remaining": 5719,
+        "remaining": 5716,
         "total": 34798
       },
       {
         "prize": 20,
-        "remaining": 5423,
+        "remaining": 5420,
         "total": 36181
       },
       {
         "prize": 15,
-        "remaining": 24407,
+        "remaining": 24400,
         "total": 144883
       },
       {
         "prize": 10,
-        "remaining": 27169,
+        "remaining": 27158,
         "total": 159116
       }
     ],
@@ -2996,32 +3236,32 @@
       },
       {
         "prize": 88,
-        "remaining": 779,
+        "remaining": 776,
         "total": 9947
       },
       {
         "prize": 50,
-        "remaining": 551,
+        "remaining": 544,
         "total": 7169
       },
       {
         "prize": 28,
-        "remaining": 758,
+        "remaining": 753,
         "total": 9420
       },
       {
         "prize": 18,
-        "remaining": 2366,
+        "remaining": 2351,
         "total": 26179
       },
       {
         "prize": 8,
-        "remaining": 12348,
+        "remaining": 12282,
         "total": 117822
       },
       {
         "prize": 5,
-        "remaining": 15840,
+        "remaining": 15756,
         "total": 144007
       }
     ],
@@ -3051,7 +3291,7 @@
       },
       {
         "prize": 100,
-        "remaining": 685,
+        "remaining": 684,
         "total": 1343
       },
       {
@@ -3061,32 +3301,32 @@
       },
       {
         "prize": 30,
-        "remaining": 2192,
+        "remaining": 2191,
         "total": 4332
       },
       {
         "prize": 20,
-        "remaining": 6554,
+        "remaining": 6553,
         "total": 12514
       },
       {
         "prize": 10,
-        "remaining": 7723,
+        "remaining": 7719,
         "total": 15063
       },
       {
         "prize": 5,
-        "remaining": 31689,
+        "remaining": 31683,
         "total": 60194
       },
       {
         "prize": 4,
-        "remaining": 44831,
+        "remaining": 44810,
         "total": 85259
       },
       {
         "prize": 2,
-        "remaining": 80513,
+        "remaining": 80481,
         "total": 150351
       }
     ],
@@ -3111,37 +3351,37 @@
       },
       {
         "prize": 50,
-        "remaining": 679,
+        "remaining": 677,
         "total": 1709
       },
       {
         "prize": 20,
-        "remaining": 2190,
+        "remaining": 2188,
         "total": 4895
       },
       {
         "prize": 10,
-        "remaining": 6970,
+        "remaining": 6968,
         "total": 14734
       },
       {
         "prize": 5,
-        "remaining": 3145,
+        "remaining": 3143,
         "total": 7364
       },
       {
         "prize": 4,
-        "remaining": 10590,
+        "remaining": 10585,
         "total": 24521
       },
       {
         "prize": 2,
-        "remaining": 52229,
+        "remaining": 52213,
         "total": 117733
       },
       {
         "prize": 1,
-        "remaining": 64181,
+        "remaining": 64164,
         "total": 139761
       }
     ],
@@ -3156,17 +3396,17 @@
     "tiers": [
       {
         "prize": 500,
-        "remaining": 5177,
+        "remaining": 5133,
         "total": 46491
       },
       {
         "prize": 250,
-        "remaining": 5937,
+        "remaining": 5885,
         "total": 54411
       },
       {
         "prize": 100,
-        "remaining": 21322,
+        "remaining": 21145,
         "total": 184832
       }
     ]
@@ -3180,7 +3420,7 @@
     "tiers": [
       {
         "prize": 100,
-        "remaining": 706,
+        "remaining": 705,
         "total": 28360
       },
       {
@@ -3224,32 +3464,32 @@
       },
       {
         "prize": 30,
-        "remaining": 756,
+        "remaining": 755,
         "total": 3364
       },
       {
         "prize": 20,
-        "remaining": 2932,
+        "remaining": 2929,
         "total": 12139
       },
       {
         "prize": 10,
-        "remaining": 2986,
+        "remaining": 2984,
         "total": 12155
       },
       {
         "prize": 5,
-        "remaining": 12216,
+        "remaining": 12200,
         "total": 48588
       },
       {
         "prize": 4,
-        "remaining": 20809,
+        "remaining": 20788,
         "total": 78985
       },
       {
         "prize": 2,
-        "remaining": 30739,
+        "remaining": 30709,
         "total": 113353
       }
     ]
@@ -3298,22 +3538,22 @@
       },
       {
         "prize": 30,
-        "remaining": 4774,
+        "remaining": 4772,
         "total": 29625
       },
       {
         "prize": 20,
-        "remaining": 6038,
+        "remaining": 6037,
         "total": 37029
       },
       {
         "prize": 15,
-        "remaining": 27537,
+        "remaining": 27534,
         "total": 148183
       },
       {
         "prize": 10,
-        "remaining": 30624,
+        "remaining": 30621,
         "total": 162855
       }
     ]
@@ -3342,12 +3582,12 @@
       },
       {
         "prize": 50,
-        "remaining": 130,
+        "remaining": 129,
         "total": 1942
       },
       {
         "prize": 30,
-        "remaining": 227,
+        "remaining": 226,
         "total": 2177
       },
       {
@@ -3357,12 +3597,12 @@
       },
       {
         "prize": 10,
-        "remaining": 801,
+        "remaining": 800,
         "total": 7251
       },
       {
         "prize": 6,
-        "remaining": 1553,
+        "remaining": 1550,
         "total": 9687
       },
       {
@@ -3372,17 +3612,17 @@
       },
       {
         "prize": 3,
-        "remaining": 6371,
+        "remaining": 6363,
         "total": 38695
       },
       {
         "prize": 2,
-        "remaining": 11719,
+        "remaining": 11711,
         "total": 77564
       },
       {
         "prize": 1,
-        "remaining": 26701,
+        "remaining": 26682,
         "total": 154920
       }
     ]
@@ -3436,17 +3676,17 @@
       },
       {
         "prize": 20,
-        "remaining": 2232,
+        "remaining": 2231,
         "total": 39196
       },
       {
         "prize": 10,
-        "remaining": 8510,
+        "remaining": 8509,
         "total": 117642
       },
       {
         "prize": 5,
-        "remaining": 13601,
+        "remaining": 13598,
         "total": 143638
       }
     ]
@@ -3494,52 +3734,52 @@
       },
       {
         "prize": 1000,
-        "remaining": 854,
+        "remaining": 851,
         "total": 2264
       },
       {
         "prize": 500,
-        "remaining": 1498,
+        "remaining": 1495,
         "total": 4108
       },
       {
         "prize": 200,
-        "remaining": 940,
+        "remaining": 938,
         "total": 2564
       },
       {
         "prize": 150,
-        "remaining": 1853,
+        "remaining": 1851,
         "total": 5128
       },
       {
         "prize": 100,
-        "remaining": 23651,
+        "remaining": 23617,
         "total": 64319
       },
       {
         "prize": 50,
-        "remaining": 18798,
+        "remaining": 18766,
         "total": 51227
       },
       {
         "prize": 25,
-        "remaining": 19571,
+        "remaining": 19531,
         "total": 51516
       },
       {
         "prize": 20,
-        "remaining": 142731,
+        "remaining": 142492,
         "total": 385068
       },
       {
         "prize": 15,
-        "remaining": 117699,
+        "remaining": 117513,
         "total": 308325
       },
       {
         "prize": 10,
-        "remaining": 216752,
+        "remaining": 216377,
         "total": 565379
       }
     ]
